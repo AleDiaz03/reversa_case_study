@@ -47,10 +47,5 @@ uv run pytest                         # pruebas (incluye la comparación complet
 
 Por eso `data/` **no debe ir entero a `.gitignore`**: sin `scope_ids.txt` y `data/boe/`, un clon nuevo no puede ejecutar `make all`. Si se prefiere no subir `data/raw/` (las condiciones del BOCM restringen la redistribución), basta con ignorar solo esa carpeta y ejecutar `make fetch` antes de `make all`.
 
-## Documentación
-- `Knowledge/plan/` — plan y decisiones de diseño (`plan_prototipo.md`, `data_model.md`, `scope.md`, `plan_produccion.md`).
-- `Knowledge/bocm_web/index.html` — explicación interactiva del dominio, la metodología, los retos y el código.
-- Documento de decisiones y guion de demo: se entregan aparte (`docs/decisiones.md`, `docs/demo.md`; la carpeta `docs/` no está en el repositorio).
-
 ## Límites conocidos
 Alcance de 7 leyes (anteriores a 2010 no hay XML). 30 operaciones en revisión: 3 supresiones de «puntos» que el BOCM no numera y 27 correcciones de numeración ambiguas. Un defecto del XML del BOCM (texto tras un «<», Ley 4/2012 art. 23). Derogaciones genéricas avisadas, nunca aplicadas. Sin derogación tácita ni sentencias del TC (solo BOCM).
