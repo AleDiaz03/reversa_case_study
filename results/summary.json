@@ -1,0 +1,17 @@
+{
+ "norms": 7,
+ "publications": 15,
+ "units": 1310,
+ "operations": 27,
+ "corrections": 36,
+ "in_review": 30,
+ "articles_by_status": {
+  "verified": 255,
+  "review": 11,
+  "auto": 2,
+  "defect": 1
+ },
+ "full_text_comparisons": 283,
+ "full_text_identical": 271,
+ "verification_failures": 0
+}

@@ -1,0 +1,71 @@
+{
+    "status": {
+        "code": "200",
+        "text": "ok"
+    },
+    "data": [
+        {
+            "materias": [
+                {
+                    "materia": {
+                        "codigo": "7163",
+                        "texto": "Viviendas de Protecci\u00f3n Oficial"
+                    }
+                }
+            ],
+            "notas": {
+                "nota": "Publicada en el BOCM n\u00fam. 171, de 20 de julio de 2017."
+            },
+            "referencias": {
+                "anteriores": [
+                    {
+                        "anterior": [
+                            {
+                                "id_norma": "BOE-A-1983-6317",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "el art. 26 del Estatuto aprobado por Ley Org\u00e1nica 3\/1983, de 25 de febrero"
+                            },
+                            {
+                                "id_norma": "BOE-A-1997-19084",
+                                "relacion": {
+                                    "codigo": "331",
+                                    "texto": "EN RELACI\u00d3N con"
+                                },
+                                "texto": "la Ley 6\/1997, de 8 de enero"
+                            },
+                            {
+                                "id_norma": "BOE-A-2004-4214",
+                                "relacion": {
+                                    "codigo": "330",
+                                    "texto": "CITA"
+                                },
+                                "texto": "Ley Reguladora de las Haciendas Locales, texto refundido aprobado por Real Decreto Legislativo 2\/2004, de 5 de marzo"
+                            },
+                            {
+                                "id_norma": "",
+                                "relacion": {
+                                    "codigo": "330",
+                                    "texto": "CITA"
+                                },
+                                "texto": "Decreto 74\/2009, de 30 de julio (BOCM n\u00fam. 188, de 10 de agosto)"
+                            }
+                        ]
+                    }
+                ],
+                "posteriores": {
+                    "posterior": {
+                        "id_norma": "BOE-A-2025-5522",
+                        "relacion": {
+                            "codigo": "210",
+                            "texto": "SE DEROGA"
+                        },
+                        "texto": "el art. 1.b y SE MODIFICA el art. 3, por Ley 7\/2024, de 26 de diciembre"
+                    }
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+# Publicaciones del alcance del prototipo (ver Knowledge/plan/scope.md)
+# Leyes base
+BOCM-20120615-1   # Ley 2/2012
+BOCM-20120709-1   # Ley 4/2012
+BOCM-20160810-3   # Ley 5/2016
+BOCM-20221222-2   # Ley 12/2022
+BOCM-20161215-1   # Ley 6/2016
+BOCM-20150303-1   # Ley 1/2015
+BOCM-20170720-1   # Ley 9/2017
+# Actos modificadores
+BOCM-20121229-2   # Ley 8/2012
+BOCM-20151231-1   # Ley 9/2015
+BOCM-20190306-1   # Ley 1/2019
+BOCM-20221222-1   # Ley 11/2022
+BOCM-20230327-1   # Ley 4/2023
+BOCM-20241227-1   # Ley 7/2024
+# Correcciones de la Ley 12/2022
+BOCM-20230111-1
+BOCM-20230112-1

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El BOCM explicado: de la gaceta al texto consolidado</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<aside id="side">
+  <h1>El BOCM, explicado</h1><small>~25 min con los puntos de control · pasa el ratón (o toca) las <dfn data-k="bocm" style="color:#ffd9a0">palabras subrayadas</dfn></small>
+  <div id="bar"><i></i></div>
+  <div id="score" class="small" style="margin-top:6px;color:#a9a69c"></div>
+  <nav id="nav"></nav>
+</aside>
+<div id="tip"></div>
+<main>
+
+<!-- 0 -->
+<section id="s0" data-t="2" data-title="Empieza aquí">
+  <span class="tag">Empieza aquí</span>
+  <h2>El problema, con una analogía</h2>
+  <p class="lead">Imagina que compras un libro de texto. Cada año, la editorial te envía por correo solo las <b>hojas de cambios</b>: «en la página 12 sustituye este párrafo», «en la página 30 añade esta frase». Nunca te manda el libro actualizado. Tu trabajo: <b>montar tú el libro actualizado</b> y poder decir «cómo ponía la página 12 el 3 de marzo».</p>
+  <div class="idea"><b>Idea clave.</b> El BOCM (el periódico oficial de Madrid) publica cada norma una vez. Cuando una norma posterior la cambia, publica <u>solo la instrucción de cambio</u>, nunca la norma ya actualizada. Esa norma actualizada se llama <dfn data-k="consolidar">texto consolidado</dfn> y no la publica nadie. El caso te pide construirla.</div>
+  <div class="card" id="pic"></div>
+  <h3>Los 7 conceptos que vas a necesitar (haz clic en cada uno)</h3>
+  <div class="qa" id="chain"></div><div class="card" id="chaininfo">Haz clic en un concepto ↑ y te explico qué es con un ejemplo.</div>
+  <div class="card"><b>Cómo usar esta web.</b>
+    <ol class="steps"><li>Lee la <b>idea clave</b> de cada sección (caja amarilla).</li><li>Juega con lo interactivo: cada ejemplo viene <b>explicado paso a paso</b>.</li><li>Al final de cada sección hay un <b>punto de control</b>: contesta y lee la explicación, aunque aciertes.</li><li>Las palabras con subrayado punteado tienen una explicación con ejemplo: pasa el ratón o haz clic.</li></ol></div>
+  <div class="next"><button class="pri" data-go="s1">Empezar →</button></div>
+</section>
+
+<!-- 1 -->
+<section id="s1" data-t="3" data-title="1 · Qué es el BOCM">
+  <span class="tag">1 · La gaceta</span>
+  <h2>Un periódico que solo imprime documentos oficiales</h2>
+  <p class="lead">El <dfn data-k="bocm">BOCM</dfn> existe por una razón sencilla: <b>una norma no vale hasta que se publica</b>. Como un anuncio en el tablón oficial: hasta que no está colgado, nadie está obligado a cumplirlo. Cada día sale un <dfn data-k="boletin">boletín</dfn> y dentro hay muchas <dfn data-k="disposicion">publicaciones</dfn> (documentos sueltos).</p>
+  <div class="idea"><b>Idea clave.</b> El boletín mezcla <i>de todo</i>: nombramientos, anuncios de contratos, avisos de juzgados, y, muy poquito, normas. De unas 20.000 publicaciones al año, solo unas 40–100 son normas generales (menos del 1 %). Lo primero que hace tu sistema es <u>separar el grano de la paja</u>.</div>
+  <h3>¿Cada cuánto sale?</h3>
+  <p>Haz clic en un día:</p>
+  <div class="card"><div class="qa" id="days"></div><div id="dayinfo" class="en"></div></div>
+  <h3>¿Qué hay dentro de un boletín?</h3>
+  <p>Está organizado en 5 secciones (I a V). Ábrelas y mira la etiqueta: <span class="pill core">núcleo</span> = lo que buscas, <span class="pill maybe">revisar</span> = a veces útil, <span class="pill ignore">ignorar</span>.</p>
+  <div class="card"><div class="tree" id="tree"></div></div>
+  <h3>El «DNI» de cada publicación: su ID</h3>
+  <p>Cada publicación tiene un ID con un formato fijo. Escribe uno (o prueba los ejemplos) y mira cómo se descompone:</p>
+  <div class="card"><div class="qa" id="idex"></div><input type="text" id="idin" value="BOCM-20261110-1"><div id="iddec" style="margin-top:8px"></div></div>
+  <div class="ej"><b>Ejemplos reales explicados</b>
+    <ul>
+      <li><span class="mono">BOCM-20261110-1</span> → publicada el 10-11-2026, la primera de ese día. Resulta ser la <b>Ley 8/2026</b>. Fíjate: el ID es de la <i>publicación</i>; la ley tiene otro nombre.</li>
+      <li><span class="mono">BOCM-20250526-1</span> → 26-05-2025, la primera de ese día. Es una <b>corrección de errores</b>.</li>
+      <li><span class="mono">BOCM-20251204-78</span> → 04-12-2025, la nº 78 de ese día. Es un aviso de una ordenanza del ayuntamiento de Loeches (por eso el número es alto: las leyes suelen salir primero).</li></ul></div>
+  <div class="check" data-s="s1"></div>
+</section>
+
+<!-- 2 -->
+<section id="s2" data-t="3" data-title="2 · Tipos de normas">
+  <span class="tag">2 · Normas y rangos</span>
+  <h2>No todas las reglas valen lo mismo</h2>
+  <p class="lead">Una <dfn data-k="norma">norma</dfn> es una regla escrita que obliga a todos y sigue vigente hasta que alguien la cambia. Su <dfn data-k="rango">rango</dfn> es su «nivel de poder», como los cargos de una empresa: el director puede cambiar lo que decide un jefe de equipo, pero no al revés.</p>
+  <div class="idea"><b>Idea clave.</b> El tipo de norma te lo dice el <u>título</u>. Y el título también te da la <u>clave para citarla</u>: <span class="mono">número/año</span>. «Ley 1/1999» = la primera ley de 1999. Cuando una norma posterior quiere cambiarla, la llama por esa clave.</div>
+  <h3>La pirámide (haz clic en cada nivel)</h3>
+  <div class="row"><div class="pyr" id="pyr"></div><div class="card" id="pyrinfo">Elige un nivel ←</div></div>
+  <h3>Aprende a leer un título</h3>
+  <p>Haz clic en cada trozo del título para saber qué es:</p>
+  <div class="card"><div class="es big2" id="ttl"></div><div id="ttlinfo" class="en">Haz clic en un trozo ↑</div></div>
+  <div class="ej"><b>Ejemplos reales explicados</b>
+    <ul>
+      <li><b>«Decreto 66/2022, de 20 de julio… por el que se modifica el Decreto 88/2021»</b>: tipo = decreto; nº 66 de 2022; aprobado el 20 de julio; modifica otro decreto (el 88/2021). El mensajero es el 66/2022; la norma que cambia es la 88/2021.</li>
+      <li><b>«Orden de 28 de julio de 2026, de la Consejería de Economía…»</b>: una orden, la firma un solo consejero. Las órdenes se identifican por su fecha (a veces no llevan número en el título).</li>
+      <li><b>«Loeches. Organización y funcionamiento. Ordenanza»</b>: norma local. Fíjate que el título <i>no</i> dice si es nueva, una modificación o un aviso: hay que leer el cuerpo.</li></ul></div>
+  <div class="check" data-s="s2"></div>
+</section>
+
+<!-- 3 -->
+<section id="s3" data-t="3" data-title="3 · Anatomía de una norma">
+  <span class="tag">3 · Anatomía</span>
+  <h2>Cómo está construida una norma</h2>
+  <p class="lead">Piensa en una norma como un árbol o un libro con índice: tiene capítulos, dentro artículos, dentro párrafos numerados, dentro elementos con letra. Para cambiar «una cosa» hay que saber <b>dónde está exactamente</b>. Eso es la <b>dirección</b>.</p>
+  <div class="idea"><b>Idea clave.</b> La unidad que te piden es el <dfn data-k="articulo">artículo</dfn>. Pero muchos cambios apuntan más abajo: a un <dfn data-k="apartado">apartado</dfn> o a una <dfn data-k="letra">letra</dfn>. La dirección se escribe de lo grande a lo pequeño: <span class="mono">artículo › apartado › letra</span>.</div>
+  <div class="row">
+    <div class="doc" id="doc"></div>
+    <div><div class="card" id="docinfo">Haz clic en una línea ←</div>
+      <div class="card"><b>Dirección de la pieza elegida</b><div id="addr" class="big" style="margin-top:6px">—</div>
+      <p class="en">Los cambios apuntan así: «<i>la letra b) del apartado 2 del artículo 9</i>».</p></div></div>
+  </div>
+  <div class="ej"><b>Ejemplo real explicado: el artículo 9 de la Ley 1/1999 (turismo)</b>
+    <div class="es">«Artículo 9.  Deberes.
+Los usuarios turísticos están obligados a:
+a) Observar las normas usuales de convivencia...
+b) Someterse a las prescripciones particulares...»</div>
+    <ul><li>«Artículo 9» = el artículo; «Deberes» = su <dfn data-k="rubrica">rúbrica</dfn> (título).</li>
+    <li>a), b), c)... = <b>letras</b>. La Ley 8/2026 «añade las letras d), e), f) y g»: eso es sumar elementos a esta lista, sin tocar a), b), c).</li>
+    <li>La dirección de la letra d) nueva sería: <span class="mono">Ley 1/1999 › Artículo 9 › letra d)</span>.</li></ul></div>
+  <div class="warn">No todas las normas son iguales: un decreto corto puede tener 3 artículos y una ley grande, capítulos y anexos. Por eso tu sistema no debe suponer una estructura fija.</div>
+  <div class="check" data-s="s3"></div>
+</section>
+
+<!-- 4 -->
+<section id="s4" data-t="3" data-title="4 · Tipos de publicaciones">
+  <span class="tag">4 · Clasificar</span>
+  <h2>¿Qué «hace» cada publicación?</h2>
+  <p class="lead">Ya sabes que casi todo el BOCM es ruido. Lo importante es poder decidir, para cada publicación, <b>qué efecto tiene sobre las normas</b>. Hay ocho tipos; cuatro cambian el texto consolidado.</p>
+  <div class="idea"><b>Idea clave.</b> Una misma publicación puede hacer varias cosas a la vez. El Decreto 66/2022, por ejemplo, <i>modifica</i> el Decreto 88/2021 y además <i>deroga</i> un artículo de otro decreto. Clasifica por efecto, no por etiqueta.</div>
+  <div class="grid" id="types"></div>
+  <h3>Juego: clasifica publicaciones reales</h3>
+  <div class="card"><span id="sc2" class="pill maybe">0 / 0</span><div id="game"></div></div>
+  <div class="check" data-s="s4"></div>
+</section>
+
+<!-- 5 -->
+<section id="s5" data-t="4" data-title="5 · Cómo se escribe un cambio">
+  <span class="tag">5 · El corazón del problema</span>
+  <h2>Un cambio es una frase con cuatro partes</h2>
+  <p class="lead">Un acto modificador <b>no</b> repite la norma entera: dice, con frases fijas, qué cambiar. Esas frases están en español normal; tu sistema tiene que entenderlas.</p>
+  <div class="idea"><b>Idea clave.</b> Cada instrucción tiene: <span class="role-norm">① la norma que cambia</span> (suele estar en el título o en la frase de apertura), <span class="role-target">② el objetivo</span> (qué pieza), <span class="role-action">③ la acción</span> (sustituir, añadir, suprimir, derogar, renumerar) y <span class="role-text">④ el texto nuevo</span> (entre « »).</div>
+  <h3>Lee una instrucción por colores</h3>
+  <div class="card"><div class="qa" id="opbar"></div><div id="opview"></div></div>
+  <h3>Antes → instrucción → después</h3>
+  <p class="en">Una tabla de lo que cada acción le hace a un artículo de ejemplo (inventado para entenderlo bien):</p>
+  <div class="card"><div id="ba"></div></div>
+  <h3>Tu turno: ¿qué acción es?</h3>
+  <div class="card" id="drill"></div>
+  <div class="grid" id="opcards"></div>
+  <div class="check" data-s="s5"></div>
+</section>
+
+<!-- 6 -->
+<section id="s6" data-t="4" data-title="6 · Máquina del tiempo">
+  <span class="tag">6 · Versiones en el tiempo</span>
+  <h2>El texto vigente en cualquier fecha</h2>
+  <p class="lead">Cada vez que un cambio entra en vigor, el artículo tiene una <dfn data-k="version">versión</dfn> nueva. El consolidado es la colección de todas las versiones, cada una con su fecha de inicio y con las publicaciones de las que sale (su <dfn data-k="procedencia">procedencia</dfn>).</p>
+  <div class="idea"><b>Idea clave.</b> Responder «¿qué decía el artículo X el día D?» = buscar, entre todas las versiones, la que estaba <u>en vigor</u> ese día. Aquí tienes una ley inventada («Ley de Parques») con cuatro cambios posteriores. Muévete por el tiempo.</div>
+  <div class="card sim tm">
+    <ol class="steps7" id="stepper"></ol>
+    <div class="tmhead"><button id="prev" class="nav">← Anterior</button>
+      <div class="tmdate"><small>Estás mirando la ley el día</small><span id="dtl" class="big"></span></div>
+      <button id="next" class="nav primary">Siguiente →</button></div>
+    <div class="tmgrid">
+      <div class="tmwhy"><div class="lbl">¿Qué ha pasado?</div><div id="tournote"></div><div id="simwarn"></div>
+        <div class="lbl" style="margin-top:14px">Los actos publicados hasta ahora</div><div id="acts"></div></div>
+      <div class="tmlaw"><div class="lbl">Texto en vigor ese día <span class="legend"><i class="lg new"></i>cambió en este paso <i class="lg gone"></i>derogado</span></div><div id="sim"></div></div>
+    </div>
+    <details class="expert"><summary>🔧 Modo experto: fecha libre y opciones</summary>
+      <p class="en">Mueve el deslizador para ver cualquier día entre 2020 y 2021.</p>
+      <input type="range" id="dt" min="0" max="731" value="0">
+      <div class="opt"><b>¿Desde cuándo cuenta un cambio?</b>
+        <div class="qa"><button id="m_eff" class="on">Desde que entra en vigor (correcto)</button><button id="m_pub">Desde que se publica (error típico)</button></div></div>
+      <div class="opt"><b>¿Qué sabíamos nosotros?</b> <span class="en">Las correcciones llegan tarde pero arreglan el pasado. Elige hasta qué día habías leído el BOCM.</span>
+        <input type="range" id="kn" min="0" max="731" value="731"><div>Solo publicaciones hasta: <span class="big" id="knl"></span> <span id="jumps" style="display:none"></span></div></div>
+    </details>
+  </div>
+  <div class="check" data-s="s6"></div>
+</section>
+
+<!-- 7 -->
+<section id="s7" data-t="3" data-title="7 · Fechas y correcciones">
+  <span class="tag">7 · Fechas</span>
+  <h2>Tres fechas distintas, una trampa</h2>
+  <p class="lead">Un acto tiene <b>tres fechas</b> que no hay que confundir: <dfn data-k="fechadisp">cuándo se aprobó o firmó</dfn>, <dfn data-k="fechapub">cuándo se publicó</dfn> y <dfn data-k="vigor">cuándo entra en vigor</dfn>. Para «el texto vigente el día X» cuenta <b>la tercera</b>.</p>
+  <div class="idea"><b>Idea clave.</b> Entre la publicación y la entrada en vigor puede haber un plazo de espera (<dfn data-k="vacatio">vacatio legis</dfn>). En ese intervalo la norma está publicada pero todavía <i>no se aplica</i>. Y la fecha de entrada en vigor está escrita en texto libre en una <dfn data-k="df">disposición final</dfn>.</div>
+  <h3>Tres casos reales (haz clic)</h3>
+  <div class="card"><div class="qa" id="dpick"></div><div class="timeline" id="dtl2"></div><div id="dnote"></div></div>
+  <h3>Correcciones de errores</h3>
+  <div class="card"><b>Un ejemplo real</b> (BOCM-20250526-1):
+    <div class="es">Apreciado error tipográfico, en la publicación del citado Convenio en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID, número 121, correspondiente al día 22 de mayo de 2025... se procede a su corrección en los siguientes términos:
+En las páginas 1 y 11 en el Sumario.
+Donde dice: Decreto 21/2025, de 21 de mayo...
+Debe decir: Decreto 27/2025, de 21 de mayo...</div>
+    <ol class="steps"><li>«Apreciado error tipográfico» → alguien se equivocó al escribir.</li><li>«publicación... número 121, 22 de mayo de 2025» → nos dice <i>qué publicación</i> corrige.</li><li>«Donde dice / Debe decir» → el texto erróneo y el correcto.</li><li>Aquí el error estaba en el <b>sumario</b> (el índice), no en el texto de ningún artículo. Aun así, es lo que debe saber tu sistema: una corrección puede <i>no</i> afectar a artículos.</li></ol>
+    <p class="en"><b>Regla práctica:</b> una corrección actúa «como si el error nunca hubiera existido» (retroactiva): arregla una versión existente, no crea una nueva. (Razonamiento jurídico: confírmalo con tus entrevistadores.)</p></div>
+  <div class="check" data-s="s7"></div>
+</section>
+
+<!-- 8 -->
+<section id="s8" data-t="3" data-title="8 · Los datos en bruto">
+  <span class="tag">8 · Lo que ve el programa</span>
+  <h2>Cada publicación es un pequeño fichero XML</h2>
+  <p class="lead">Tu sistema no «lee una página»: descarga un fichero con <b>metadatos</b> (datos sobre el documento) y el <b>texto</b>. Haz clic en cada línea del XML real para ver para qué sirve.</p>
+  <div class="row"><div class="xml" id="xml"></div><div class="card" id="xmlinfo">Haz clic en una línea ←</div></div>
+  <h3>Prueba un clasificador sencillo por reglas</h3>
+  <p class="en">Es la versión de juguete del paso 2 de tu sistema. Escribe un título (o elige uno) y mira qué decide y por qué.</p>
+  <div class="card"><div class="qa" id="clsex"></div><input type="text" id="clsin" value="Ley 8/2026, de 4 de noviembre, por la que se modifica la Ley 1/1999"><div id="clsout" style="margin-top:8px"></div></div>
+  <h3>Constructor de URLs</h3>
+  <div class="card"><div id="urls" class="mono"></div>
+    <p class="en">Sé educado: el robots.txt pide <b>10 segundos entre peticiones</b> y prohíbe algunas rutas (EPUB, resúmenes de boletín, /search/). Solo el <b>PDF firmado</b> tiene validez legal; HTML y XML son informativos.</p></div>
+  <div class="warn">El texto del cuerpo es <b>plano</b> (sin etiquetas de artículo): hay que reconocer los artículos por líneas como <span class="mono">Artículo 9.  Deberes.</span>. Y las tablas suelen ser <b>imágenes</b>.</div>
+  <div class="check" data-s="s8"></div>
+</section>
+
+<!-- 9 -->
+<section id="s9" data-t="3" data-title="9 · Trampas">
+  <span class="tag">9 · Dónde se complica</span>
+  <h2>Doce trampas (haz clic en cada tarjeta)</h2>
+  <p class="lead">Cada tarjeta explica la trampa, da un ejemplo y dice qué debería hacer tu sistema. Lo importante: en el documento final te piden hablar de <b>limitaciones y problemas</b>; esta lista es tu cantera.</p>
+  <div class="grid" id="gotchas"></div>
+  <div class="check" data-s="s9"></div>
+</section>
+
+<!-- 10 -->
+<section id="s10" data-t="3" data-title="10 · Tu sistema">
+  <span class="tag">10 · Todo junto</span>
+  <h2>El caso en siete pasos</h2>
+  <p class="lead">Con lo que sabes ya, el sistema se ve así. Las barras de dificultad son una opinión mía: discútelas.</p>
+  <div class="grid" id="pipe"></div>
+  <h3>Ejemplo completo con la Ley 8/2026</h3>
+  <div class="ej"><ol class="steps">
+   <li><b>Descargas</b> BOCM-20261110-1 y su XML: rango = LEY, sección I.A, título «…por la que se modifica la Ley 1/1999…».</li>
+   <li><b>Clasificas</b>: contiene «se modifica» → es una <i>modificación</i>.</li>
+   <li><b>Norma objetivo</b>: «Ley 1/1999» (leída del título y de la frase «La Ley 1/1999... queda modificada como sigue»).</li>
+   <li><b>Extraes</b> la instrucción «Uno.»: acción = AÑADIR; objetivo = Ley 1/1999 › art. 8 › letras i) y j); texto = lo que va entre « ».</li>
+   <li><b>Fecha de efecto</b>: la disposición final dice «a los tres meses de su publicación» → ≈ 10-02-2027.</li>
+   <li><b>Aplicas</b> el cambio a la versión vigente del art. 8 y guardas la versión nueva.</li></ol>
+   <p class="en">Resultado que tu sistema guardaría (formato orientativo):</p>
+   <pre class="xml">{
+  "norma": "Ley 1/1999",
+  "articulo": "8",
+  "desde": "2027-02-10",
+  "hasta": null,
+  "texto": "… letras a) … h) + i) A acceder a los establecimientos… + j) Recibir…",
+  "fuentes": ["BOCM-19990xxx-x (texto original, por confirmar)", "BOCM-20261110-1"]
+}</pre>
+   <p class="en">«Desde» y «fuentes» son lo que permite responder: «el artículo 8, el 1-3-2027, dice ESTO y viene de estas publicaciones».</p></div>
+  <div class="card"><b>La pregunta final que debe poder contestar tu sistema:</b>
+    <div class="es">artículo 8 de la Ley 1/1999, el 2027-03-01  →  texto + publicaciones del BOCM de las que sale</div></div>
+  <div class="card"><b>Fuera de alcance para producir:</b> BOE u otras webs de legislación consolidada. Solo se permiten para <i>comprobar</i> tus resultados.</div>
+  <div class="check" data-s="s10"></div>
+</section>
+
+<!-- prototipo -->
+<section id="sp" data-t="5" data-title="Tu prototipo: el flujo completo">
+  <span class="tag">Prototipo · de principio a fin</span>
+  <h2>La cadena de montaje de tu sistema</h2>
+  <p class="lead">Tu prototipo es una <b>cadena de montaje</b>: cada fase recibe algo, lo transforma y se lo pasa a la siguiente. Aquí la ves entera, con un ejemplo inventado (la «Ley de Parques» de la sección 6).</p>
+  <div class="idea"><b>Idea clave.</b> Seis verbos resumen todo: <b>descargar → entender la ley original → entender los cambios → aplicarlos → consultar → comprobar</b>. Lo demás (caché, interfaz, IA) es soporte.</div>
+  <div class="card pf">
+    <div class="qa pfbar"><button id="pf_play" class="nav primary">▶ Ver el ejemplo de principio a fin</button>
+      <span class="pfmode"><b>Ver:</b> <button id="pf_proto" class="on">Prototipo</button><button id="pf_prod">Producción</button></span></div>
+    <div id="pfflow" class="pfflow"></div>
+    <div id="pfstores" class="pfstores"></div>
+    <div id="pfdetail" class="pfdetail"><div class="en">Haz clic en cualquier fase (o pulsa ▶) y verás qué entra, qué sale y qué guarda.</div></div>
+    <h4 style="margin:16px 0 6px">¿En qué orden se construye? (rebanadas)</h4>
+    <div class="qa" id="pfslices"></div><div id="pfslicenote" class="en"></div>
+  </div>
+  <div class="card pdb">
+    <h3 style="margin-top:0">La base de datos: 7 tablas con datos reales</h3>
+    <p class="en">Ejemplo con la <b>Ley 2/2012</b> y la <b>Ley 8/2012</b> (que le añade el artículo 2 bis). Los datos salen de los XML reales del BOCM; los textos van abreviados. Las columnas son <b>provisionales</b> (el diseño definitivo es el paso 4).</p>
+    <div class="pdbmap" id="pdbmap"></div>
+    <div class="qa" id="pdbtabs"></div>
+    <div id="pdbview"></div>
+    <h4 style="margin:16px 0 6px">Sigue un dato: «¿qué decía el artículo 2 bis de la Ley 2/2012 el día…?»</h4>
+    <div class="qa" id="pdbq"></div><div id="pdbans" class="pdbans"></div>
+    <div class="idea"><b>Tres fechas, no mezclar.</b> <code>date_signed</code> = cuándo se firma la norma («de 12 de junio»). <code>date_published</code> = cuándo sale en el BOCM. <code>valid_from</code> = cuándo <u>entra en vigor</u>, que lo dice el propio texto. En este ejemplo: la Ley 8/2012 se publica el 29-12-2012, pero su artículo 2 bis rige desde el 1-1-2013.</div>
+    <div class="warn"><b>Reglas de integridad (las hace cumplir la base de datos):</b> <code>norm.base_pub_id</code> apunta a una publicación de <code>category</code> <b>new</b> (o, como excepción, <b>restated_text</b>: un <i>texto refundido</i>, que reúne una ley y sus cambios en un solo texto). Y las versiones de una misma unidad no pueden solaparse en el tiempo.</div>
+  </div>
+  <div class="check" data-s="sp"></div>
+</section>
+
+<!-- codigo -->
+<section id="sc" data-t="6" data-title="El código del prototipo">
+  <span class="tag">Prototipo · el código</span>
+  <h2>Qué hace cada archivo de <code>src/</code></h2>
+  <p class="lead">El código real que hay ahora mismo (unas 2.800 líneas en 17 archivos). Haz clic en un archivo para ver qué hace, y en cada una de sus partes para ver el código con su explicación. El contenido se genera leyendo los archivos de verdad, así que no se queda desfasado.</p>
+  <div class="idea"><b>Idea clave.</b> Cada archivo tiene <u>un solo trabajo</u>. <code>ingest.py</code> descarga y guarda, <code>classify.py</code> clasifica, <code>split.py</code> trocea una ley en artículos y apartados, <code>effect.py</code> calcula fechas, <code>refs.py</code> entiende «el apartado 2 del artículo 13», <code>extract.py</code> lee los cambios, <code>apply.py</code> los aplica y construye el texto de cada fecha y <code>verify.py</code> los contrasta con el BOE. Hay dos recorridos para seguir paso a paso: el de la descarga y el de trocear y extraer.</div>
+  <div class="card cx tm">
+    <h4 style="margin:0 0 6px">Recorrido de un dato: lo que pasa al ejecutar <code>bocm ingest</code></h4>
+    <div class="qa" id="cxflows"></div>
+    <ol class="steps7" id="cxsteps"></ol>
+    <div class="qa"><button class="nav" id="cx_prev">← Anterior</button><button class="nav primary" id="cx_next">Siguiente →</button><span class="en" id="cxflownote" style="align-self:center"></span></div>
+    <h4 style="margin:14px 0 6px">Los archivos y quién usa a quién</h4>
+    <div id="cxmap" class="cxmap"></div>
+    <div id="cxfile" class="cxfile"></div>
+    <div class="cxgrid"><div id="cxparts" class="cxparts"></div><div id="cxpart" class="cxpart"></div></div>
+  </div>
+  <div class="check" data-s="sc"></div>
+</section>
+
+<!-- resultados -->
+<section id="sr" data-t="8" data-title="Resultados y metodología">
+  <span class="tag">Prototipo · resultados</span>
+  <h2>Qué hemos conseguido, cómo y qué nos costó</h2>
+  <p class="lead">Todo en lenguaje llano. Las cifras salen de ejecutar de verdad <code>bocm build</code> y <code>bocm verify</code> con los XML guardados.</p>
+
+  <h3>1 · El resultado en una frase</h3>
+  <div class="idea">Con <u>solo el BOCM</u> el sistema reconstruye 7 leyes, lee 8 publicaciones que las modifican o corrigen, y obtiene <b>27 cambios</b> y 36 correcciones de errores con su fecha. Al compararlo con el BOE (que solo se usa para <i>comprobar</i>), las <b>7 leyes coinciden</b> en fechas de cambio, en artículos tocados y en texto nuevo (21 de 21 textos idénticos). Lo que no se puede decidir sin una persona se queda marcado, <u>no se inventa</u>.</div>
+  <div class="grid" id="rs_nums"></div>
+
+  <h3>2 · Qué sale en cada ley</h3>
+  <p class="en">Una fila por ley. «Unidades» son las piezas en que se trocea (artículos, apartados, letras…). «Cambios» son las operaciones que le afectan.</p>
+  <div id="rs_table"></div>
+
+  <h3>3 · La metodología, paso a paso</h3>
+  <ol class="steps" id="rs_method"></ol>
+  <div class="card"><b>Regla de oro:</b> el sistema <u>nunca adivina</u>. Si una fecha, un destino o un texto no están claros, la operación se guarda como <code>pending_review</code> con una nota que dice por qué. Así el resultado es siempre auditable: cada texto se puede rastrear hasta la frase del BOCM que lo originó.</div>
+
+  <h3>4 · Los retos que nos encontramos</h3>
+  <p class="en">Pulsa en cada uno: qué pasaba, cómo se resolvió y qué aprendimos.</p>
+  <div id="rs_chal"></div>
+
+  <h3>5 · Hallazgos</h3>
+  <div id="rs_find"></div>
+
+  <h3>6 · Lo que NO está resuelto (con honestidad)</h3>
+  <div id="rs_lim"></div>
+
+  <h3>7 · Cómo reproducirlo</h3>
+  <pre class="xml">make all                          # uv sync + 114 pruebas + reconstruir todo + comparar con el BOE (sin red ni clave de API)
+open results/viewer/index.html    # el visor
+uv run bocm text "Ley 6/2016" 13 2023-04-16</pre>
+  <div class="check" data-s="sr"></div>
+</section>
+
+<!-- 11 -->
+<section id="s11" data-t="0" data-title="Glosario">
+  <span class="tag">Glosario</span>
+  <h2>Todos los términos legales, en palabras simples</h2>
+  <div id="gloss"><input type="text" id="gq" placeholder="busca: derogar, vacatio, apartado…"><div id="gl"></div></div>
+</section>
+
+<!-- 12 -->
+<section id="s12" data-t="0" data-title="Repaso final">
+  <span class="tag">Repaso</span>
+  <h2>¿Cómo vas?</h2>
+  <p class="lead">Tu progreso en los puntos de control. Los que fallaste se pueden repetir recargando la sección.</p>
+  <div class="card" id="review"></div>
+  <div class="card"><b>Tres preguntas abiertas para pensar (contesta con tus palabras):</b>
+    <ol class="steps"><li>Un decreto se publica el 10 de febrero y dice «entrará en vigor a los tres meses de su publicación». Sustituye el artículo 4 de un decreto anterior. Alguien pregunta qué dice el artículo 4 el 1 de abril. ¿Qué respondes y qué fechas y publicaciones necesitas?</li>
+    <li>Aparece una «Corrección de errores del Decreto 27/2025» con un bloque «Donde dice / Debe decir». ¿Tu sistema crea una versión nueva o modifica una existente? ¿Qué implica para la pregunta «qué creía el sistema el 1 de junio de 2025»?</li>
+    <li>Una ley dice «Queda derogada la Ley 3/1999 y cuantas disposiciones se opongan a lo establecido en esta ley». ¿Qué parte puede aplicar tu sistema y qué haces con la otra?</li></ol></div>
+</section>
+
+</main>
+<script src="glossary.js"></script>
+<script src="checks.js"></script>
+<script src="examples.js"></script>
+<script src="code.js"></script>
+<script src="results.js"></script>
+<script src="report.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,71 @@
+{
+    "status": {
+        "code": "200",
+        "text": "ok"
+    },
+    "data": [
+        {
+            "materias": [
+                {
+                    "materia": {
+                        "codigo": "7094",
+                        "texto": "Urbanismo"
+                    }
+                }
+            ],
+            "notas": {
+                "nota": "Publicada en el BOCM n\u00fam. 142, de 15 de junio de 2012."
+            },
+            "referencias": {
+                "anteriores": [
+                    {
+                        "anterior": [
+                            {
+                                "id_norma": "BOE-A-1999-17589",
+                                "relacion": {
+                                    "codigo": "210",
+                                    "texto": "DEROGA"
+                                },
+                                "texto": "los arts. 18, 28, 46.6 y 47.3 de la Ley 16\/1999, de 29 de abril"
+                            },
+                            {
+                                "id_norma": "BOE-A-2002-14844",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "los arts. 50, 52 y A\u00d1ADE el art. 60.bis a la Ley 5\/2002, de 27de junio"
+                            },
+                            {
+                                "id_norma": "BOE-A-2001-18984",
+                                "relacion": {
+                                    "codigo": "407",
+                                    "texto": "A\u00d1ADE"
+                                },
+                                "texto": "la disposici\u00f3n adicional 2 y RENUMERA la disposici\u00f3n adicional \u00fanica como 1 de la Ley 9\/2001, de 17 de julio"
+                            },
+                            {
+                                "id_norma": "BOE-A-1983-6317",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "el art. 26 del Estatuto aprobado por Ley Org\u00e1nica 3\/1983, de 25 de febrero"
+                            }
+                        ]
+                    }
+                ],
+                "posteriores": {
+                    "posterior": {
+                        "id_norma": "BOE-A-2013-2685",
+                        "relacion": {
+                            "codigo": "407",
+                            "texto": "SE A\u00d1ADE"
+                        },
+                        "texto": "el art. 2.bis, por Ley 8\/2012, de 28 de diciembre"
+                    }
+                }
+            }
+        }
+    ]
+}

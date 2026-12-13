@@ -1,0 +1,63 @@
+{
+    "status": {
+        "code": "200",
+        "text": "ok"
+    },
+    "data": [
+        {
+            "materias": [
+                {
+                    "materia": {
+                        "codigo": "7169",
+                        "texto": "Voluntariado"
+                    }
+                }
+            ],
+            "notas": {
+                "nota": "Publicada en el BOCM n\u00fam. 52 de 3 de marzo de 2015"
+            },
+            "referencias": {
+                "anteriores": [
+                    {
+                        "anterior": [
+                            {
+                                "id_norma": "BOE-A-1994-14603",
+                                "relacion": {
+                                    "codigo": "210",
+                                    "texto": "DEROGA"
+                                },
+                                "texto": "la Ley 3\/1994, de 19 de mayo"
+                            },
+                            {
+                                "id_norma": "BOE-A-2003-13185",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "el art. 59 de la Ley 11\/2003, de 27 de marzo"
+                            },
+                            {
+                                "id_norma": "BOE-A-1983-6317",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "el art. 1.3 del Estatuto aprobado por Ley Org\u00e1nica 3\/1983, de 25 de febrero"
+                            }
+                        ]
+                    }
+                ],
+                "posteriores": {
+                    "posterior": {
+                        "id_norma": "BOE-A-2023-14347",
+                        "relacion": {
+                            "codigo": "407",
+                            "texto": "SE A\u00d1ADE"
+                        },
+                        "texto": "el art. 7 bis, por Ley 4\/2023, de 22 de marzo"
+                    }
+                }
+            }
+        }
+    ]
+}

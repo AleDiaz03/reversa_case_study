@@ -1,0 +1,75 @@
+{
+    "status": {
+        "code": "200",
+        "text": "ok"
+    },
+    "data": [
+        {
+            "materias": [
+                {
+                    "materia": {
+                        "codigo": "6893",
+                        "texto": "T\u00edtulos acad\u00e9micos y profesionales"
+                    }
+                }
+            ],
+            "notas": {
+                "nota": "Publicada en el BOCM n\u00fam. 300, de 15 de diciembre de 2016."
+            },
+            "referencias": {
+                "anteriores": [
+                    {
+                        "anterior": [
+                            {
+                                "id_norma": "BOE-A-1995-8733",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "el art. 10 de la Ley 15\/1994, de 28 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-1983-6317",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "el Estatuto aprobado por Ley Org\u00e1nica 3\/1983, de 25 de febrero"
+                            }
+                        ]
+                    }
+                ],
+                "posteriores": [
+                    {
+                        "posterior": [
+                            {
+                                "id_norma": "BOE-A-2023-14347",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "SE MODIFICA"
+                                },
+                                "texto": "el art. 13, por Ley 4\/2023, de 22 de marzo"
+                            },
+                            {
+                                "id_norma": "BOE-A-2023-7343",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "SE MODIFICA"
+                                },
+                                "texto": "los arts. 2, 5, 13, 25, 27, 28 y la disposici\u00f3n transitoria 1, por Ley 11\/2022, de 21 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-2019-5822",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "SE MODIFICA"
+                                },
+                                "texto": "los arts. 14 y 20 y la disposici\u00f3n adicional 2.2, por Ley 1\/2019, de 27 de febrero"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

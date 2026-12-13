@@ -1,0 +1,542 @@
+{
+ "id": "law-1-2015",
+ "name": "Ley 1/2015",
+ "title": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid",
+ "modified_by": [
+  {
+   "pub": "BOCM-20230327-1",
+   "ops": [
+    "add"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "law-1-2015:u002",
+   "name": "Artículo 1",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 1.  Objeto\nLa presente ley tiene por objeto promover y fortalecer el voluntariado, así como crear el marco idóneo para que las relaciones que puedan establecerse entre los destinatarios de las actividades de voluntariado, los voluntarios, las organizaciones de voluntariado y las Administraciones públicas contribuyan de manera óptima al bienestar social.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 1",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u003",
+   "name": "Artículo 2",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 2.  Ámbito de aplicación\n1.  Esta ley será de aplicación a los voluntarios, a las organizaciones de voluntariado, a aquellas entidades e instituciones que desarrollen programas de voluntariado, independientemente de su titularidad y del lugar donde radique su sede social, y a las Administraciones públicas que desarrollen programas de voluntariado.\n2.  La actividad de voluntariado incluida en el ámbito de aplicación de esta ley deberá desarrollarse en el ámbito territorial de la Comunidad de Madrid y encuadrarse en las competencias propias de la misma, sin perjuicio de lo dispuesto en el artículo 20 de esta ley en relación a los voluntarios en el exterior, ya sea en el ámbito de la cooperación al desarrollo o en otro.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 2",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u006",
+   "name": "Artículo 3",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 3.  Concepto de voluntariado\nA los efectos de la presente ley, se entiende por voluntariado el conjunto de actividades de interés general desarrolladas por personas físicas en el seno de organizaciones públicas o privadas, que tengan un carácter libre, gratuito y solidario, sin que tengan por causa una obligación personal o un deber jurídico.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 3",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u007",
+   "name": "Artículo 4",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 4.  Principios inspiradores del voluntariado\nSon principios inspiradores del voluntariado:\na)  La libertad como expresión de una opción individual y como fin último del voluntariado.\nb)  El reconocimiento a la riqueza y diversidad del voluntariado implica que deben ser las organizaciones y sus voluntarios quienes acuerden libremente sus relaciones.\nc)  La coordinación y complementariedad de las relaciones entre las organizaciones de voluntariado, las Administraciones públicas, los destinatarios de las actividades de voluntariado y los voluntarios.\nd)  El reconocimiento de la familia como agente de bienestar social fundamental y la necesaria coordinación entre las relaciones familiares, de amistad, y de voluntariado.\ne)  La autonomía frente a los poderes públicos.\nf)  La innovación para un voluntariado libre, abierto, participativo y eficaz.\ng)  En general, todos aquellos principios que, como los de no discriminación y pluralismo, inspiran la convivencia en una sociedad libre, democrática y participativa.\nh)  La transformación y mejora de la sociedad.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 4",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u017",
+   "name": "Artículo 5",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 5.  El voluntario\n1.  Se considera voluntario, a los efectos de la presente ley, la persona que realiza actividades de voluntariado de acuerdo con lo establecido en el artículo 3.\n2.  Los menores de edad no emancipados podrán ser voluntarios y participar en programas o proyectos de voluntariado, previa autorización expresa de sus padres, tutores o de la institución que los tenga a su cargo, con respeto, en todo caso, a la voluntad del menor y a sus derechos reconocidos por las leyes.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 5",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u020",
+   "name": "Artículo 6",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 6.  Derechos\nEl voluntario tiene los siguientes derechos:\na)  Acordar libremente con la organización de voluntariado los contenidos y condiciones de la actividad de voluntariado, así como los cambios que en relación con la misma puedan producirse.\nb)  Ser tratado sin discriminación, respetando su libertad, dignidad y derecho a su intimidad y realizar su actividad en condiciones de seguridad e higiene.\nc)  Ser asegurado contra los riesgos de accidente y enfermedad, así como por daños y perjuicios causados a terceros, derivados directamente del ejercicio del voluntariado.\nd)  A cesar libremente en la organización de voluntariado a la que se encuentre vinculado, previo aviso suficiente que no perjudique los intereses del destinatario, del voluntario, ni de la organización de voluntariado.\ne)  Disponer de una acreditación de voluntario expedida por la organización de voluntariado.\nf)  A que su actividad sea certificada, por la organización de voluntariado, mediante documento que sirva como certificación de las actividades realizadas y de las capacidades adquiridas.\ng)  A que la organización de voluntariado cumpla con la normativa relativa a protección de datos de carácter personal.\nh)  A recibir formación permanente tanto en los espacios formales como en los no formales, que tenga en cuenta tanto la acción de voluntariado a desarrollar como las necesidades de las personas voluntarias.\ni)  Todos cuantos se deriven de la presente Ley y del resto del ordenamiento jurídico.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 6",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u030",
+   "name": "Artículo 7",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 7.  Deberes\nEl voluntario tiene los siguientes deberes:\na)  Cumplir los contenidos y condiciones de la actividad acordados libremente con la organización de voluntariado.\nb)  Respetar los principios inspiradores contemplados en esta Ley y lo previsto en otras disposiciones normativas vigentes, así como los objetivos y estatutos de la organización de voluntariado.\nc)  Respetar los derechos y libertades de quienes son destinatarios de las actividades de voluntariado.\nd)  Disponer de acreditación identificativa de su condición de voluntario cuando realice tal actividad.\ne)  Guardar, cuando proceda, confidencialidad de la información recibida y conocida en el desarrollo de su actividad voluntaria.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 7",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:n-BOCM-20230327-1-002-1",
+   "name": "Artículo 7 bis",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2023-04-16",
+     "text": "Artículo 7 bis.  Formación especializada\nTodo voluntario cuya actividad requiera estar en contacto habitual con niños recibirá formación especializada, inicial y continúa, que lo capacite para prevenir, detectar precozmente, comunicar y responder adecuadamente ante las distintas formas de violencia sobre la infancia",
+     "sources": [
+      {
+       "pub": "BOCM-20230327-1",
+       "op": "add",
+       "unit": "Artículo 7 bis",
+       "instruction": "Se introduce un nuevo artículo 7 bis con la siguiente redacción:"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u036",
+   "name": "Artículo 8",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 8.  Certificación de la actividad del voluntario\nEl voluntario podrá solicitar a la organización de voluntariado, en cualquier momento posterior al inicio de su actividad, certificación de sus actividades de voluntariado al objeto del reconocimiento y acreditación de la experiencia y capacitación adquiridas.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 8",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u038",
+   "name": "Artículo 9",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 9.  Derechos de los destinatarios de las actividades de voluntariado\nLos destinatarios de las actividades de voluntariado tienen los siguientes derechos:\na)  Tendrán garantizada su libertad, el respeto hacia su voluntad y hacia sus relaciones familiares, de amistad, de buena vecindad, así como a las que ya existiesen con otras organizaciones de voluntariado.\nb)  No podrán ser discriminados por razón de nacimiento, raza, sexo, religión, discapacidad, opinión o cualquier otra condición o circunstancia personal o social.\nc)  Podrán obtener el cambio del voluntario asignado, pudiendo prescindir previo aviso de los servicios de voluntariado.\nd)  Se posibilitará la continuidad de la actividad prestada con la sustitución del voluntario que no acuda o que cese.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 9",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u044",
+   "name": "Artículo 10",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 10.  Organización de voluntariado\nSe considera organización de voluntariado a la persona jurídica sin ánimo de lucro, pública o privada, que desarrolla actividades de interés general con la participación de voluntarios.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 10",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u045",
+   "name": "Artículo 11",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 11.  Funcionamiento de la organización de voluntariado\nLas organizaciones de voluntariado observarán los siguientes elementos en su funcionamiento:\na)  Elegir libremente su misión, objetivos y estrategia de actuación, sin otros límites que los establecidos en la Constitución y el resto del ordenamiento jurídico.\nb)  Respetar los derechos de los voluntarios, de acuerdo con lo regulado en el artículo 6 de esta ley.\nc)  Respetar los derechos de los destinatarios del voluntariado, de acuerdo con lo regulado en el artículo 9 de esta ley.\nd)  Cumplir los contenidos y condiciones de la actividad acordados libremente con los voluntarios de la organización.\ne)  Respetar los principios inspiradores contemplados en esta ley.\nf)  Cumplir con la normativa relativa a protección de datos de carácter personal, así como guardar la debida confidencialidad sobre la información relativa a los voluntarios y a los destinatarios.\ng)  Ajustar su actividad al resto de la normativa vigente, de acuerdo con la forma jurídica que adopten.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 11",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u053",
+   "name": "Artículo 12",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 12.  Responsabilidad frente a terceros\n1.  Las organizaciones de voluntariado responderán frente a terceros por los daños y perjuicios causados, por acción u omisión, por el voluntario que participe en sus programas, como consecuencia de su actuación.\n2.  Esta responsabilidad se regirá por la normativa que resulte de aplicación conforme a la naturaleza pública o privada de la organización de voluntariado.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 12",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u056",
+   "name": "Artículo 13",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 13.  El voluntariado en servicios públicos\n1.  La colaboración de los voluntarios en la Administraciones Públicas y en las entidades de derecho público con personalidad jurídica propia, vinculadas o dependientes de aquellas, que no tengan ánimo de lucro, se ajustará a lo dispuesto en esta ley y preferentemente se prestará a través de convenios o acuerdos de colaboración con entidades sin ánimo de lucro privadas.\n2.  El voluntario y las organizaciones de voluntariado no llevarán a cabo actividades que sean realizadas por el personal al servicio de las Administraciones Públicas, no tendrán la consideración de personal al servicio de las Administraciones Públicas, ni asumirán el ejercicio de funciones públicas ni obligaciones propias de la Administración.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 13",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u060",
+   "name": "Artículo 14",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 14.  Fomento del voluntariado\nLas Administraciones públicas en el ámbito territorial de la Comunidad de Madrid promoverán acciones dirigidas a incentivar la participación ciudadana en actividades de voluntariado como medida de reconocimiento del valor que el voluntariado tiene para la sociedad.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 14",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u061",
+   "name": "Artículo 15",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 15.  Información, asesoramiento y formación\nLas Administraciones públicas de la Comunidad de Madrid promoverán servicios de información, asesoramiento y formación en materia de voluntariado a los ciudadanos, ya sea cuando estos actúen como particulares o como representantes de instituciones, organizaciones de voluntariado, o empresas.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 15",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u062",
+   "name": "Artículo 16",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 16.  Actividades de voluntariado de las Administraciones públicas\nLas Administraciones públicas que ejecuten proyectos de voluntariado tendrán la consideración de organizaciones de voluntariado, a los efectos de la presente ley. Estos proyectos los desarrollarán preferentemente en colaboración con entidades sin ánimo de lucro.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 16",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u063",
+   "name": "Artículo 17",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 17.  Innovación en voluntariado\nLas Administraciones públicas de la Comunidad de Madrid promoverán la innovación mediante fórmulas que garanticen la eficacia del voluntariado y para adecuarlo, de manera permanente, a las necesidades del contexto en que se desenvuelva.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 17",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u064",
+   "name": "Artículo 18",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 18.  Colaboración con las Administraciones públicas\nLas Administraciones públicas podrán establecer convenios u otras formas de colaboración con aquellas entidades que desarrollen programas de voluntariado en el ámbito territorial de la Comunidad de Madrid y cumplan los requisitos previstos en el ordenamiento jurídico.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 18",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u066",
+   "name": "Artículo 19",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 19.  Responsabilidad social empresarial y voluntariado corporativo\n1.  Se entiende por voluntariado corporativo aquel promovido por una empresa o institución para que personas vinculadas a esta, (empleados, jubilados, accionistas, proveedores, entre otros), participen en actividades de voluntariado.\n2.  Con el fin de favorecer la implicación de la sociedad madrileña en actividades de voluntariado, la Comunidad de Madrid fomentará las iniciativas que contribuyan a impulsar el ejercicio de la responsabilidad social de las empresas.\n3.  La Comunidad de Madrid promoverá las acciones de voluntariado corporativo de las empresas con el objetivo de poner su experiencia y solidaridad al servicio de la sociedad.\n4.  Para la realización de actividades de voluntariado corporativo, si estas se realizan en colaboración con organizaciones de voluntariado, se suscribirá un acuerdo entre la empresa y la organización de voluntariado, en el que se establezcan las líneas de actuación y el marco de la estrategia de responsabilidad social corporativa de la empresa que corresponda.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 19",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u071",
+   "name": "Artículo 20",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Artículo 20.  Voluntario en el exterior y de cooperación internacional al desarrollo\n1.  A los efectos de la presente ley se entiende por voluntario en el exterior a toda persona física que, vinculada a una organización pública o privada de voluntariado que desarrolle programas de voluntariado en el ámbito territorial de la Comunidad de Madrid, participe en la ejecución de proyectos y programas de dicha organización en el exterior.\n2.  Tanto en el caso del voluntario en el exterior, como en el de cooperación al desarrollo, su actividad se regirá, en todo lo no previsto en esta Ley, por lo dispuesto en la Ley 13/1999, de 29 de abril, de Cooperación para el Desarrollo de la Comunidad de Madrid, la Ley 23/1998, de 7 de julio, de Cooperación Internacional para el Desarrollo y, en su caso, por el Real Decreto 519/2006, de 28 de abril, por el que se establece el Estatuto del Cooperante, según el régimen jurídico aplicable en cada caso.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Artículo 20",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u074",
+   "name": "Disposición adicional única",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Disposición adicional única.  Régimen especial del voluntariado de protección civil\nEl voluntariado de protección civil se regirá en cuanto a su organización, funcionamiento y régimen jurídico por su normativa específica, constituida por el Decreto 125/1998, de 2 de julio, por el que se aprueba el Reglamento de Organización y Funcionamiento del Voluntariado Municipal de Protección Civil, y en los aspectos no regulados por dicha normativa, por la presente ley.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Disposición adicional única",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u075",
+   "name": "Disposición derogatoria única",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Disposición derogatoria única.  Derogación normativa\nQueda derogada la Ley 3/1994, de 19 de mayo, del Voluntariado Social en la Comunidad de Madrid, entendiéndose que las referencias hechas a la misma en otras disposiciones normativas lo son, a partir de su entrada en vigor, a la presente ley. Asimismo, se entenderán derogadas las demás normas de igual o inferior rango, en cuanto contradigan o se opongan a lo dispuesto en la presente ley.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Disposición derogatoria única",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u076",
+   "name": "Disposición final primera",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Disposición final primera.  Modificación del artículo 59 de la Ley 11/2003, de 27 de marzo, de Servicios Sociales de la Comunidad de Madrid\nSe modifica el artículo 59 de la Ley 11/2003, de 27 de marzo, de Servicios Sociales de la Comunidad de Madrid, quedando como sigue:\n“Artículo 59\nDel voluntariado\n1.  La Comunidad de Madrid fomentará el voluntariado activo en el ámbito de los servicios sociales de la Comunidad de Madrid. De manera particular, promoverá el voluntariado de personas con discapacidad, facilitando su actividad en proyectos de voluntariado.\n2.  El régimen jurídico aplicable a los voluntarios y a las entidades de voluntariado será el establecido por la legislación vigente en materia de voluntariado de la Comunidad de Madrid”.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Disposición final primera",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u077",
+   "name": "Disposición final segunda",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Disposición final segunda.  Desarrollo reglamentario\nSe autoriza al Consejo de Gobierno para que, en el ámbito de sus competencias, dicte las disposiciones reglamentarias necesarias para el desarrollo y aplicación de la presente ley.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Disposición final segunda",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-1-2015:u078",
+   "name": "Disposición final tercera",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2015-03-23",
+     "text": "Disposición final tercera.  Entrada en vigor\nLa presente ley entrará en vigor a los veinte días de su publicación en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID, debiendo ser publicada en el “Boletín Oficial del Estado”.",
+     "sources": [
+      {
+       "pub": "BOCM-20150303-1",
+       "op": "create",
+       "unit": "Disposición final tercera",
+       "instruction": "Ley 1/2015, de 24 de febrero, del Voluntariado en la Comunidad de Madrid"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  }
+ ],
+ "publications": {
+  "BOCM-20230327-1": {
+   "title": "Ley 4/2023, de 22 de marzo, de Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia de la Comunidad de Madrid",
+   "date": "2023-03-27",
+   "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/03/27/BOCM-20230327-1.xml"
+  }
+ }
+}

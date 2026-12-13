@@ -1,0 +1,31 @@
+[project]
+name = "bocm-consol"
+version = "0.1.0"
+description = "Texto consolidado de normas a partir del BOCM (única fuente); el BOE solo se usa para verificar."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+    "lxml>=5.2",
+    "pydantic>=2.7",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+pdf = ["pdfplumber>=0.11"]   # solo respaldo: tablas/anexos que vengan como imagen o solo en PDF
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+bocm = "bocm_consol.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bocm_consol"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

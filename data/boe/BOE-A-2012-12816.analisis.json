@@ -1,0 +1,128 @@
+{
+    "status": {
+        "code": "200",
+        "text": "ok"
+    },
+    "data": [
+        {
+            "materias": [
+                {
+                    "materia": {
+                        "codigo": "7094",
+                        "texto": "Urbanismo"
+                    }
+                }
+            ],
+            "notas": [
+                {
+                    "nota": [
+                        "Entrada en vigor, con la salvedad indicada, el el 10 de julio de 2012.",
+                        "Publicada en el BOCM n\u00fam. 162, de 9 de julio de 2012."
+                    ]
+                }
+            ],
+            "referencias": {
+                "anteriores": [
+                    {
+                        "anterior": [
+                            {
+                                "id_norma": "BOE-A-2012-2980",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "Disposici\u00f3n adicional 1.2 de la Ley 6\/2011, de 28 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-2012-2979",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "determinados preceptos Ley 5\/2011, de 23 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-2003-5183",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "determinados preceptos Ley de Tasas y Precios P\u00fablicos de la Comunidad de Madrid, texto refundido aprobado por Decreto Legislativo 1\/2002, de 24 de octubre"
+                            },
+                            {
+                                "id_norma": "BOE-A-1998-20650",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "Disposici\u00f3n adicional de la Ley 10\/1998, de 9 de julio"
+                            },
+                            {
+                                "id_norma": "BOE-A-1995-18784",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "art. 33 de la Ley 9\/1995, de 28 de marzo"
+                            },
+                            {
+                                "id_norma": "BOE-A-1991-413",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "art. 44.3 de la Ley 9\/1990, de 8 de noviembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-1984-2926",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "art. 44.4 de la Ley 1\/1983, de 13 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-1983-6317",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "Estatuto aprobado por Ley Org\u00e1nica 3\/1983, de 25 de febrero"
+                            },
+                            {
+                                "id_norma": "BOE-A-2002-4375",
+                                "relacion": {
+                                    "codigo": "331",
+                                    "texto": "EN RELACI\u00d3N con"
+                                },
+                                "texto": "la Ley 12\/2001, de 21 de diciembre"
+                            }
+                        ]
+                    }
+                ],
+                "posteriores": [
+                    {
+                        "posterior": [
+                            {
+                                "id_norma": "BOE-A-2023-7343",
+                                "relacion": {
+                                    "codigo": "210",
+                                    "texto": "SE DEROGA"
+                                },
+                                "texto": "el art. 22, por Ley 11\/2022, de 21 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-2016-4510",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "SE MODIFICA"
+                                },
+                                "texto": "el art. 13.Dos, por Ley 9\/2015, de 28 de diciembre"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

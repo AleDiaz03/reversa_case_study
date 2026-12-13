@@ -1,0 +1,107 @@
+{
+  "BOCM-20120615-1": {
+    "bytes": 46344,
+    "fetched_at": null,
+    "file": "BOCM-20120615-1.xml",
+    "sha256": "75894fb1cda69bdfabc609be9cc8e30b1775a964bfa47005a1ebe36503aafe99",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2012/06/15/BOCM-20120615-1.xml"
+  },
+  "BOCM-20120709-1": {
+    "bytes": 161421,
+    "fetched_at": null,
+    "file": "BOCM-20120709-1.xml",
+    "sha256": "1967c087f406c1c9d844ac1f6fbfe95de7dc5cd889be91427e80ae5c989b0f26",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2012/07/09/BOCM-20120709-1.xml"
+  },
+  "BOCM-20121229-2": {
+    "bytes": 220661,
+    "fetched_at": null,
+    "file": "BOCM-20121229-2.xml",
+    "sha256": "e05b37393e6487106a3ac3cc3bfd7083dcb989c50b747bd8239a49b3eb426c1f",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2012/12/29/BOCM-20121229-2.xml"
+  },
+  "BOCM-20150303-1": {
+    "bytes": 32421,
+    "fetched_at": null,
+    "file": "BOCM-20150303-1.xml",
+    "sha256": "25a7d3b60effa8eea7e6b1498be596d8fc02978e4c7d9197660bab719ab29932",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2015/03/03/BOCM-20150303-1.xml"
+  },
+  "BOCM-20151231-1": {
+    "bytes": 123338,
+    "fetched_at": null,
+    "file": "BOCM-20151231-1.xml",
+    "sha256": "cb42ad370a4da69884c0fc9493c626119aff96abdb9cec4b197fac0784ca296c",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2015/12/31/BOCM-20151231-1.xml"
+  },
+  "BOCM-20160810-3": {
+    "bytes": 26253,
+    "fetched_at": null,
+    "file": "BOCM-20160810-3.xml",
+    "sha256": "da80409b29208f393cb66e57e9ee4afeabd8bc0ac51d3be2767ebe04f8649857",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2016/08/10/BOCM-20160810-3.xml"
+  },
+  "BOCM-20161215-1": {
+    "bytes": 75664,
+    "fetched_at": null,
+    "file": "BOCM-20161215-1.xml",
+    "sha256": "214082b392bdfc0cd0bfb5a803472de600e1ff21f75caa44d439db8bf192cede",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2016/12/15/BOCM-20161215-1.xml"
+  },
+  "BOCM-20170720-1": {
+    "bytes": 20925,
+    "fetched_at": null,
+    "file": "BOCM-20170720-1.xml",
+    "sha256": "a170d7a688e5b4829e17c8fe3c7676738d794ae7bb8706352819ad6eb5a00446",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2017/07/20/BOCM-20170720-1.xml"
+  },
+  "BOCM-20190306-1": {
+    "bytes": 16888,
+    "fetched_at": null,
+    "file": "BOCM-20190306-1.xml",
+    "sha256": "e0d631713f77ea5bdcec315fb92b8ac7c59d04f750a0fb41b8a70f1da77ae0ee",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2019/03/06/BOCM-20190306-1.xml"
+  },
+  "BOCM-20221222-1": {
+    "bytes": 545217,
+    "fetched_at": null,
+    "file": "BOCM-20221222-1.xml",
+    "sha256": "860524cf4c82559460abad0b98d20810eb718f507693c2f2ba80363e52b9abe3",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2022/12/22/BOCM-20221222-1.xml"
+  },
+  "BOCM-20221222-2": {
+    "bytes": 201368,
+    "fetched_at": null,
+    "file": "BOCM-20221222-2.xml",
+    "sha256": "f82a1ef7ab3ba1af5cb9c8e0be4f0a4ef882e5f64cd9a4adcc7c98efc08290e0",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2022/12/22/BOCM-20221222-2.xml"
+  },
+  "BOCM-20230111-1": {
+    "bytes": 7647,
+    "fetched_at": null,
+    "file": "BOCM-20230111-1.xml",
+    "sha256": "eba54e5891f17e36417cb344d76c9814f4280d45da911d8ee225657765fcad89",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/01/11/BOCM-20230111-1.xml"
+  },
+  "BOCM-20230112-1": {
+    "bytes": 2145,
+    "fetched_at": null,
+    "file": "BOCM-20230112-1.xml",
+    "sha256": "0143e9b0d906f2dede46c60536683d7209e72872492916ffb96acfe0b1a6b3d6",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/01/12/BOCM-20230112-1.xml"
+  },
+  "BOCM-20230327-1": {
+    "bytes": 348239,
+    "fetched_at": null,
+    "file": "BOCM-20230327-1.xml",
+    "sha256": "5a0f8cab921afdfb27de3c7af0d753cdc01251b0809696156b0d388343bb8efa",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/03/27/BOCM-20230327-1.xml"
+  },
+  "BOCM-20241227-1": {
+    "bytes": 269724,
+    "fetched_at": null,
+    "file": "BOCM-20241227-1.xml",
+    "sha256": "91e4c649787fa5383ec0f8dda348f3ea682dcbb88ca74146d3e6810057fa44f4",
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/12/27/BOCM-20241227-1.xml"
+  }
+}

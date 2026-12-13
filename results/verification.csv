@@ -1,0 +1,41 @@
+norm,check,unit,date,result,detail
+law-2-2012,change_dates,,,ok,"ours=['2012-07-15', '2013-01-01'] boe=['2012-07-15', '2013-01-01']"
+law-2-2012,modified_articles,,,ok,ours=['A2 bis'] boe=['A2 bis']
+law-2-2012,new_text,,,ok,1/1 identical
+law-4-2012,change_dates,,,ok,"ours=['2012-07-10', '2013-01-01', '2016-01-01', '2022-12-23'] boe=['2012-07-10', '2013-01-01', '2016-01-01', '2022-12-23']"
+law-4-2012,modified_articles,,,ok,"ours=['A13', 'A22'] boe=['A13', 'A22']"
+law-4-2012,new_text,,,ok,0/0 identical
+law-5-2016,change_dates,,,ok,"ours=['2016-08-11', '2022-12-23'] boe=['2016-08-11', '2022-12-23']"
+law-5-2016,modified_articles,,,ok,ours=['DT2'] boe=['DT2']
+law-5-2016,new_text,,,ok,0/0 identical
+law-12-2022,change_dates,,,ok,ours=['2023-01-11'] boe=['2023-01-11']
+law-12-2022,modified_articles,,,ok,ours=[] boe=[]
+law-12-2022,new_text,,,ok,0/0 identical
+law-6-2016,change_dates,,,ok,"ours=['2017-06-15', '2019-03-07', '2022-12-23', '2023-04-16'] boe=['2017-06-15', '2019-03-07', '2022-12-23', '2023-04-16']"
+law-6-2016,modified_articles,,,ok,"ours=['A13', 'A14', 'A2', 'A20', 'A25', 'A27', 'A28', 'A5', 'DA2', 'DT1'] boe=['A13', 'A14', 'A2', 'A20', 'A25', 'A27', 'A28', 'A5', 'DA2', 'DT1']"
+law-6-2016,new_text,,,ok,18/18 identical
+law-1-2015,change_dates,,,ok,"ours=['2015-03-23', '2023-04-16'] boe=['2015-03-23', '2023-04-16']"
+law-1-2015,modified_articles,,,ok,ours=['A7 bis'] boe=['A7 bis']
+law-1-2015,new_text,,,ok,1/1 identical
+law-9-2017,change_dates,,,ok,"ours=['2017-07-21', '2024-12-28'] boe=['2017-07-21', '2024-12-28']"
+law-9-2017,modified_articles,,,ok,"ours=['A1', 'A3'] boe=['A1', 'A3']"
+law-9-2017,new_text,,,ok,1/1 identical
+law-2-2012,full_text,,,ok,23/23 identical
+law-4-2012,full_text,,,ok,38/40 identical
+law-4-2012,full_text,Artículo 13,2016-01-01,known,en la letra 505: nosotros «…alizaciondeservicios1sedeclaranaextinguirenlacomunidaddemadridlascateg» / BOE «…alizaciondeserviciostressuspensiondedeterminadosapartadosdelpactosobre»
+law-4-2012,full_text,Artículo 23,2012-07-10,source_defect,"el XML del BOCM pierde el texto que sigue a un «<» («It<4», «4<It<20»); el BOE conserva ese texto"
+law-5-2016,full_text,,,ok,6/6 identical
+law-12-2022,full_text,,,ok,115/125 identical
+law-12-2022,full_text,Artículo 2,2023-01-11,known,en la letra 194: nosotros «…culadasodependientes4asimismoseaplicaraalosserviciossocialesprestadosp» / BOE «…culadasodependientes2asimismoseaplicaraalosserviciossocialesprestadosp»
+law-12-2022,full_text,Artículo 5,2023-01-11,known,en la letra 473: nosotros «…eranciaycolaboraciontenerasignadounprofesionaldereferenciaqueasegurela» / BOE «…eranciaycolaboracionctenerasignadounprofesionaldereferenciaqueasegurel»
+law-12-2022,full_text,Artículo 10,2023-01-11,known,en la letra 2040: nosotros «…odeserviciossociales10elaseguramientodelasuficienciafinancieratecnicay» / BOE «…odeserviciossociales4elaseguramientodelasuficienciafinancieratecnicayd»
+law-12-2022,full_text,Artículo 11,2023-01-11,known,en la letra 2844: nosotros «…lecimientodelrecurso10dichapropuestaseraestudiadaporlacomunidaddemadri» / BOE «…lecimientodelrecurso4dichapropuestaseraestudiadaporlacomunidaddemadrid»
+law-12-2022,full_text,Artículo 15,2023-01-11,known,en la letra 633: nosotros «…neldiagnosticosocial4atencionprofesionalpersonalizadaenlosambitosperso» / BOE «…neldiagnosticosocial5atencionprofesionalpersonalizadaenlosambitosperso»
+law-12-2022,full_text,Artículo 69,2023-01-11,known,en la letra 230: nosotros «…imariaoespecializada3losserviciosdeinspeccioncontroldecalidadautorizac» / BOE «…imariaoespecializada2losserviciosdeinspeccioncontroldecalidadautorizac»
+law-12-2022,full_text,Artículo 70,2023-01-11,known,en la letra 562: nosotros «…concertacionpublicas2lasentidadesdeiniciativaprivadaqueparticipenenlag» / BOE «…concertacionpublicas3lasentidadesdeiniciativaprivadaqueparticipenenlag»
+law-12-2022,full_text,Artículo 84,2023-01-11,known,en la letra 1532: nosotros «…syserviciosrecibidoshvisitareldomiciliodelaspersonasbeneficiariasdelas» / BOE «…syserviciosrecibidosgvisitareldomiciliodelaspersonasbeneficiariasdelas»
+law-12-2022,full_text,Artículo 89,2023-01-11,known,en la letra 662: nosotros «…odeserviciossocialesdlosrecursosdecaracterextraordinarioquesedestinenp» / BOE «…odeserviciossocialeselosrecursosdecaracterextraordinarioquesedestinenp»
+law-12-2022,full_text,Artículo 105,2023-01-11,known,en la letra 357: nosotros «…administrativabasica4sinperjuiciodelasancionquepudieracorresponderporl» / BOE «…administrativabasica2sinperjuiciodelasancionquepudieracorresponderporl»
+law-6-2016,full_text,,,ok,51/51 identical
+law-1-2015,full_text,,,ok,26/26 identical
+law-9-2017,full_text,,,ok,12/12 identical

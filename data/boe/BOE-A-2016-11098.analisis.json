@@ -1,0 +1,71 @@
+{
+    "status": {
+        "code": "200",
+        "text": "ok"
+    },
+    "data": [
+        {
+            "materias": [
+                {
+                    "materia": {
+                        "codigo": "5281",
+                        "texto": "Organizaci\u00f3n de las Comunidades Aut\u00f3nomas"
+                    }
+                }
+            ],
+            "notas": {
+                "nota": "Publicada en el BOCM n\u00fam. 190, de 10 de agosto de 2016."
+            },
+            "referencias": {
+                "anteriores": [
+                    {
+                        "anterior": [
+                            {
+                                "id_norma": "BOE-A-2011-8629",
+                                "relacion": {
+                                    "codigo": "270",
+                                    "texto": "MODIFICA"
+                                },
+                                "texto": "el art. 3 de la Ley 9\/2010, de 23 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-2016-4510",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "la disposici\u00f3n adicional 4 de la Ley 9\/2015, de 28 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-2016-2870",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "disposici\u00f3n final 1 de la Ley 7\/2015, de 28 de diciembre"
+                            },
+                            {
+                                "id_norma": "BOE-A-1983-6317",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "los arts. 27 y 37 del Estatuto aprobado por Ley Org\u00e1nica 3\/1983, de 25 de febrero"
+                            }
+                        ]
+                    }
+                ],
+                "posteriores": {
+                    "posterior": {
+                        "id_norma": "BOE-A-2023-7343",
+                        "relacion": {
+                            "codigo": "210",
+                            "texto": "SE DEROGA"
+                        },
+                        "texto": "la disposici\u00f3n transitoria 2.2, por Ley 11\/2022, de 21 de diciembre"
+                    }
+                }
+            }
+        }
+    ]
+}

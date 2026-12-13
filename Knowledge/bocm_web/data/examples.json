@@ -1,0 +1,379 @@
+[
+ {
+  "id": "BOCM-20261118-1",
+  "url": "https://www.bocm.es/bocm-20261118-1",
+  "type": "new_law_preamble_and_first_articles",
+  "title": "Ley 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid",
+  "excerpt_es": "LEY 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid.\nLa Presidenta de la Comunidad de Madrid.\nHago saber que la Asamblea de Madrid ha aprobado la presente Ley, que yo, en nombre del Rey, promulgo.\nPREÁMBULO\n[...]\nArtículo 1.  Asistencia jurídica a la Comunidad de Madrid.\n1.  Corresponde a la Abogacía General de la Comunidad de Madrid el asesoramiento jurídico y la representación y defensa letrada, ante toda clase de órganos judiciales [...]",
+  "what_it_means_en": "A brand-new regional law. It opens with a formula saying the regional parliament approved it and the President promulgates it; a preamble explains why; then numbered articles hold the actual rules.",
+  "markers": [
+   "rango LEY",
+   "seccion I.A",
+   "title starts 'LEY n/AAAA, de D de mes'",
+   "'Hago saber que la Asamblea de Madrid ha aprobado'",
+   "PREÁMBULO then Artículo 1",
+   "ELI-registered (type l)"
+  ]
+ },
+ {
+  "id": "BOCM-20101025-1",
+  "url": "https://www.bocm.es/bocm-20101025-1",
+  "type": "texto_refundido_decreto_legislativo",
+  "title": "Decreto Legislativo 1/2010 (Texto Refundido, tributos cedidos por el Estado)",
+  "excerpt_es": "Decreto Legislativo 1/2010, de 21 de octubre, del Consejo de Gobierno, por el que se aprueba el Texto Refundido de las Disposiciones Legales de la Comunidad de Madrid en materia de tributos cedidos por el Estado.\n[...]\nArtículo único\nAprobación del Texto Refundido de las disposiciones legales de la Comunidad de Madrid en materia de tributos cedidos por el Estado\nSe aprueba el Texto Refundido de las disposiciones legales de la Comunidad de Madrid en materia de tributos cedidos por el Estado, que se incluye a continuación.\n[...]\nDisposición derogatoria única\nDerogación normativa\nQuedan derogadas las siguientes disposiciones:\n1. La Ley 7/2002, de 25 de julio, [...]",
+  "what_it_means_en": "A 'texto refundido' gathers scattered laws on one subject into one tidy text, under authority delegated by the parliament (here Ley 10/2009 gave the Government ten months). It adds no new policy: the old scattered provisions are repealed and replaced by the single consolidated text.",
+  "markers": [
+   "rango DECRETO LEGISLATIVO (XML rango field; search type 'DECRETO LEGISLATIVO')",
+   "title contains 'por el que se aprueba el Texto Refundido'",
+   "body = 'Artículo único. Aprobación' + attached text",
+   "Disposición derogatoria lists the old laws",
+   "ELI type dlg"
+  ]
+ },
+ {
+  "id": "BOCM-20241220-1",
+  "url": "https://www.bocm.es/bocm-20241220-1",
+  "type": "amendment_replaces_article",
+  "title": "Decreto 114/2024 (modifica el Decreto 163/2008, control de acceso)",
+  "excerpt_es": "Artículo único\nModificación del Decreto 163/2008, de 29 de diciembre, del Consejo de Gobierno, por el que se regula la actividad de control de acceso a espectáculos públicos y actividades recreativas\nEl Decreto 163/2008, de 29 de diciembre, queda modificado como sigue:\nUno.  El párrafo a) del artículo 5.1 queda redactado en los siguientes términos:\n“a)\tDirigir y ordenar la entrada de los asistentes al establecimiento público, [...]”.",
+  "what_it_means_en": "Replacement: the old wording of point (a) of article 5.1 is wiped and swapped for the new text inside the curly quotes. The numbered 'Uno., Dos., ...' items are separate edits; the text in quotes is the new law text.",
+  "markers": [
+   "title 'por el que se modifica el Decreto N/AAAA'",
+   "'Artículo único' + 'Uno. ... queda redactado'",
+   "new text inside “ ” (or « » in laws)",
+   "rango DECRETO, seccion I.A"
+  ]
+ },
+ {
+  "id": "BOCM-20241227-1",
+  "url": "https://www.bocm.es/bocm-20241227-1",
+  "type": "amendment_adds_article_or_paragraph",
+  "title": "Ley 7/2024 (medio ambiente y ordenación del territorio) - additions",
+  "excerpt_es": "Veintidós.  Se adiciona la letra d) al apartado 3 del artículo 79 con el siguiente tenor literal:\n«d)\tPara la realización de actuaciones de dotación incluso las que requieran de la equidistribución de cargas y beneficios».\n[...]\nSesenta y seis.  Se añade una disposición adicional séptima, que queda redactada de la siguiente manera:\n«Disposición adicional séptima.  Instalaciones de la red de transporte de energía [...]»",
+  "what_it_means_en": "Addition: nothing is removed; a new letter or a new whole provision is inserted into the target law (here Ley 9/2001 del Suelo). Vocabulary varies: 'se añade', 'se adiciona', 'se incorpora', 'se crea'.",
+  "markers": [
+   "verbs 'se añade' / 'se adiciona' / 'se incorpora' / 'se crea'",
+   "new block in « »",
+   "preamble also announces 'se incorporan el artículo 18 bis, 18 ter, 18 quater y 18 quinquies'"
+  ]
+ },
+ {
+  "id": "BOCM-20181228-1",
+  "url": "https://www.bocm.es/bocm-20181228-1",
+  "type": "amendment_adds_with_bis_and_new_paragraph",
+  "title": "Ley 6/2018 de Medidas Fiscales (modifica el Texto Refundido de 2010)",
+  "excerpt_es": "Uno.  Se modifica el índice del siguiente modo:\n[...]\n2.  Se crea un artículo 11 bis, dentro del Capítulo I “Impuesto sobre la Renta de las Personas Físicas” [...], que se denominará “Artículo 11 bis.  Deducción por cuidado de hijos menores de 3 años”.\n[...]\n2.  Se añade un apartado 3 con el siguiente contenido:\n“3.  En el caso de que la vivienda adquirida no llegue a habitarse efectivamente en el plazo de 12 meses [...]”",
+  "what_it_means_en": "'bis' (also ter, quater...) is the Spanish way to insert an article between two existing ones without renumbering everything: art. 11 bis sits between 11 and 12. New paragraphs are added the same way.",
+  "markers": [
+   "'se crea un artículo N bis'",
+   "'Se añade un apartado 3'",
+   "target = a texto refundido (Decreto Legislativo 1/2010)",
+   "title says 'por la que se modifica el Texto Refundido ...'"
+  ]
+ },
+ {
+  "id": "BOCM-20241227-1",
+  "url": "https://www.bocm.es/bocm-20241227-1",
+  "type": "amendment_deletes",
+  "title": "Ley 7/2024 - deletions",
+  "excerpt_es": "Veintiuno.  Se suprime el apartado 3 del artículo 69.\n[...]\nSiete.  Se suprimen los artículos 12, 13, 14.\n[...]\nCuarenta y siete.  Se deroga el artículo 167 duodecies.",
+  "what_it_means_en": "Deletion: the named paragraph/articles cease to exist in the target law. Both 'suprimir' and 'derogar' are used for this inside amendment lists; the instruction itself carries no replacement text.",
+  "markers": [
+   "verbs 'se suprime(n)' / 'se deroga'",
+   "no quoted text follows",
+   "'duodecies' = 12th Latin-numbered insertion (bis, ter, ..., duodecies)"
+  ]
+ },
+ {
+  "id": "BOCM-20241227-1",
+  "url": "https://www.bocm.es/bocm-20241227-1",
+  "type": "amendment_renumbers",
+  "title": "Ley 7/2024 - renumbering (animal-protection law; exact target law not verified)",
+  "excerpt_es": "Siete.  Se suprimen los artículos 12, 13, 14.\nOcho.  Se modifica el artículo 15 que pasa a ser el artículo 12 y se denomina «Gestión del Registro de identificación de animales de compañía de la Comunidad de Madrid».\nNueve.  Se modifica el artículo 16, que pasa a ser el artículo 13, el cual queda redactado del siguiente modo:\n«Artículo 13.  Requisitos de núcleos zoológicos de animales de compañía. [...]»",
+  "what_it_means_en": "After deleting articles 12-14, the old article 15 is renamed and renumbered to 12, and 16 to 13. Renumbering is stated in prose ('pasa a ser'), so a reader must track that old 'Artículo 15' and new 'Artículo 12' are the same provision.",
+  "markers": [
+   "'pasa a ser el artículo N'",
+   "combined with 'se modifica' and 'se suprimen'",
+   "edge case: numbers in later text refer to NEW numbering"
+  ]
+ },
+ {
+  "id": "BOCM-20261118-1",
+  "url": "https://www.bocm.es/bocm-20261118-1",
+  "type": "repeal_whole_law_and_generic_clause",
+  "title": "Ley 9/2026 - disposición derogatoria",
+  "excerpt_es": "Disposición derogatoria única.  Derogación normativa.\n1.  Queda derogada la Ley 3/1999, de 30 de marzo, de Ordenación de los Servicios Jurídicos de la Comunidad de Madrid.\n2.  Asimismo, quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en la presente ley.",
+  "what_it_means_en": "Paragraph 1 is an express repeal: a named law disappears. Paragraph 2 is the generic clause: anything of equal or lower rank that conflicts is repealed, but it names nothing, so you cannot tell from the text which provisions are affected.",
+  "markers": [
+   "heading 'Disposición derogatoria (única)'",
+   "'Queda derogada la Ley N/AAAA' = express",
+   "'cuantas disposiciones ... se opongan' = generic/tacit"
+  ]
+ },
+ {
+  "id": "BOCM-20241227-1",
+  "url": "https://www.bocm.es/bocm-20241227-1",
+  "type": "repeal_express_inside_amending_law",
+  "title": "Ley 7/2024 - disposición derogatoria única (amending law)",
+  "excerpt_es": "Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo establecido en esta Ley.\nAsimismo, quedan derogados expresamente el apartado tercero del artículo 122 de la Ley 2/2003, de 11 de marzo, de Administración Local de la Comunidad de Madrid, así como el artículo 167 duodecies y la disposición adicional sexta de la Ley 9/2001, de 17 de julio, del Suelo de la Comunidad de Madrid.",
+  "what_it_means_en": "An amending law can also repeal parts of other laws in its final clauses. The same deletions already appeared in the amendment list (e.g. 'Se deroga el artículo 167 duodecies'), so a tool must not apply them twice.",
+  "markers": [
+   "same deletion stated twice (body + disposición derogatoria)",
+   "'quedan derogados expresamente'"
+  ]
+ },
+ {
+  "id": "BOCM-20141017-1",
+  "url": "https://www.bocm.es/bocm-20141017-1",
+  "type": "entry_into_force_immediate",
+  "title": "Decreto 120/2014 (disposición final segunda)",
+  "excerpt_es": "DISPOSICIÓN FINAL SEGUNDA\nEntrada en vigor\nEl presente Decreto entrará en vigor el día de su publicación en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID.",
+  "what_it_means_en": "Takes effect on the publication date itself (day 0).",
+  "markers": [
+   "'el día de su publicación'",
+   "'Entrada en vigor' heading"
+  ]
+ },
+ {
+  "id": "BOCM-20241220-1",
+  "url": "https://www.bocm.es/bocm-20241220-1",
+  "type": "entry_into_force_next_day",
+  "title": "Decreto 114/2024 (disposición final única)",
+  "excerpt_es": "DISPOSICIÓN FINAL ÚNICA\nEntrada en vigor\nEl presente Decreto entrará en vigor el día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID.",
+  "what_it_means_en": "Takes effect the day after publication. This is the commonest form in the 2022-2026 sample (Ley 9/2026, Ley 6/2024, Ley 7/2024, Orden 2026, Decreto 114/2024, Orden 2014).",
+  "markers": [
+   "'el día siguiente al de su publicación'"
+  ]
+ },
+ {
+  "id": "BOCM-20221222-1",
+  "url": "https://www.bocm.es/bocm-20221222-1",
+  "type": "entry_into_force_with_delayed_part_vacatio",
+  "title": "Ley 11/2022 (disposición final octava)",
+  "excerpt_es": "1.  La presente Ley entrará en vigor el día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID.\n2.  La modificación de la Ley 11/2001, de 19 de diciembre, relativa a la acreditación de la convivencia mediante el empadronamiento [...] será de aplicación a las solicitudes de inscripción en el Registro de Uniones de Hecho que se presenten a partir de los tres meses a contar desde el día siguiente a la entrada en vigor de esta Ley.\n3.  Lo dispuesto en el último párrafo [...] surtirá efectos desde el 1 de enero de 2020.",
+  "what_it_means_en": "The law as a whole is in force the next day, but one change only applies to applications filed 3 months later, and another has retroactive effect from 1 Jan 2020. So 'in force' is not one date per law: dates can differ by provision. (No whole-law 'a los tres meses' vacatio was found in this sample: UNVERIFIED whether any exist.)",
+  "markers": [
+   "multi-paragraph DF 'Entrada en vigor'",
+   "'a partir de los tres meses'",
+   "'surtirá efectos desde el 1 de enero de 2020' (retroactive effects)"
+  ]
+ },
+ {
+  "id": "BOCM-20261118-1",
+  "url": "https://www.bocm.es/bocm-20261118-1",
+  "type": "transitional_provision",
+  "title": "Ley 9/2026 (disposiciones transitorias)",
+  "excerpt_es": "Disposición transitoria primera.  Vigencia del Reglamento de la Abogacía General de la Comunidad de Madrid.\nHasta la entrada en vigor del reglamento de desarrollo de esta ley, continuará siendo de aplicación el Reglamento de la Abogacía General de la Comunidad de Madrid, aprobado por Decreto 105/2018, de 19 de junio, en todo aquello que no se oponga, contradiga o resulte incompatible con lo dispuesto en la misma.",
+  "what_it_means_en": "A bridge rule: the old regulation keeps working until the new implementing regulation exists, except where it conflicts with the new law.",
+  "markers": [
+   "heading 'Disposición transitoria ...'",
+   "'Hasta la entrada en vigor de ... continuará siendo de aplicación'"
+  ]
+ },
+ {
+  "id": "BOCM-20241227-1",
+  "url": "https://www.bocm.es/bocm-20241227-1",
+  "type": "transitional_provision_applies_with_opt_out",
+  "title": "Ley 7/2024 (disposición transitoria primera)",
+  "excerpt_es": "La modificación operada por la presente ley en la redacción de los artículos 14.2, 17.e), 20 bis, [...] será de aplicación inmediata a la entrada en vigor de la presente ley. No obstante, los interesados podrán solicitar en el plazo de 1 mes la continuación, conforme a la normativa anterior, de los expedientes en tramitación aún no resueltos de modo definitivo.",
+  "what_it_means_en": "New wording applies at once, but people with unfinished cases get one month to ask to stay under the old rules. Shows that an amendment can have a split date regime recorded only in a transitional clause.",
+  "markers": [
+   "'será de aplicación inmediata'",
+   "'No obstante ... conforme a la normativa anterior'"
+  ]
+ },
+ {
+  "id": "BOCM-20241220-1",
+  "url": "https://www.bocm.es/bocm-20241220-1",
+  "type": "transitional_provision_short",
+  "title": "Decreto 114/2024 (disposición transitoria única)",
+  "excerpt_es": "DISPOSICIÓN TRANSITORIA ÚNICA\nRenovación de certificados en trámite\nEste decreto no se aplica a los procedimientos de renovación de certificados acreditativos para ejercer las funciones de control de acceso que se encuentren en trámite en la fecha de su entrada en vigor.",
+  "what_it_means_en": "The amendment does not touch cases already in progress when it takes effect.",
+  "markers": [
+   "'Este decreto no se aplica a los procedimientos ... en trámite'"
+  ]
+ },
+ {
+  "id": "BOCM-20250526-1",
+  "url": "https://www.bocm.es/bocm-20250526-1",
+  "type": "correction_of_errors_donde_dice_debe_decir",
+  "title": "Corrección de errores del Decreto 27/2025 (FP)",
+  "excerpt_es": "CORRECCIÓN de errores del Decreto 27/2025, de 21 de mayo, del Consejo de Gobierno, por el que se regula la ordenación y organización del Sistema de Formación Profesional de la Comunidad de Madrid.\nApreciado error tipográfico, en la publicación del citado Convenio en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID, número 121, correspondiente al día 22 de mayo de 2025 (número de inserción 03/7.994/25), se procede a su corrección en los siguientes términos:\nEn las páginas 1 y 11 en el Sumario.\nDonde dice:\nDecreto 21/2025, de 21 de mayo, [...]\nDebe decir:\nDecreto 27/2025, de 21 de mayo, [...]",
+  "what_it_means_en": "A tiny fix: the original printed 'Decreto 21/2025' in the table of contents; it should read 27/2025. Note the text mistakenly says 'Convenio' - the correction notices themselves can contain slips. The correction points to the original by bulletin number, date and insertion number.",
+  "markers": [
+   "rango CORRECCIÓN",
+   "title 'CORRECCIÓN de errores del ...'",
+   "'Donde dice: / Debe decir:' on separate lines",
+   "cites original BOCM number + 'número de inserción'"
+  ]
+ },
+ {
+  "id": "BOCM-20101122-1",
+  "url": "https://www.bocm.es/bocm-20101122-1",
+  "type": "correction_of_errors_inline_dice",
+  "title": "Corrección de errores del Decreto Legislativo 1/2010",
+  "excerpt_es": "Advertidos errores en la publicación del citado Decreto Legislativo (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID número 255), de 25 de octubre de 2010, páginas 17 a 41, número inserción 03/40.219/10, se procede a su corrección en los siguientes términos:\n1. Errores procedentes del texto remitido para su publicación:\n. Disposición derogatoria única, apartado 6 (página 18). Donde dice: “de la Ley 4/2009, 20 de julio, [...]”, debe decir “de la Ley 4/2009, de 20 de julio, [...]”.\n2. Errores de publicación: [...]",
+  "what_it_means_en": "Corrections can be typed inline ('Donde dice ..., debe decir ...') and located by clause and printed page. Here they also distinguish errors in the text sent by the government from printing errors, and one correction re-inserts an omitted index.",
+  "markers": [
+   "rango CORRECCIÓN, seccion I.A",
+   "inline 'Donde dice “...”, debe decir “...”'",
+   "located by 'apartado N (página N)'",
+   "corrects a texto refundido"
+  ]
+ },
+ {
+  "id": "BOCM-20250207-1",
+  "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2025/02/07/BOCM-20250207-1.xml",
+  "type": "correction_of_errors_content_in_image",
+  "title": "Corrección de errores de la Ley 9/2024 (Presupuestos) - from earlier notes",
+  "excerpt_es": "(Substantive 'dice / debe decir' tables are a GIF image in the HTML and absent from XML/JSON; only the signed PDF carries them.) Source: Knowledge/bocm_document_structure_and_examples.md, sample 4.",
+  "what_it_means_en": "Edge case: for some corrections the machine-readable XML has almost no usable text, so the correction cannot be applied automatically without reading the PDF/image. Not re-fetched in this audit.",
+  "markers": [
+   "rango CORRECCIÓN",
+   "text only in image/PDF"
+  ]
+ },
+ {
+  "id": "BOCM-20251204-78",
+  "url": "https://www.bocm.es/bocm-20251204-78",
+  "type": "municipal_ordinance_initial_approval_notice",
+  "title": "Loeches - modificación ordenanza (tráfico)",
+  "excerpt_es": "Aprobado inicialmente por el Pleno de este Ayuntamiento, en sesión ordinaria del día 20 de noviembre de 2025, el expediente de modificación ordenanza número 34, reguladora del tráfico y circulación, se expone al público en la Secretaría del Ayuntamiento, durante el plazo de treinta días para posibles alegaciones. De no existir reclamaciones, el acuerdo se entenderá definitivamente aprobado.",
+  "what_it_means_en": "Step 1 of 2: the council approved a draft; it is open for public comment for 30 days. If nobody objects it becomes final automatically - but BOCM may then publish nothing at all, or a final-approval notice. The ordinance text is NOT in this notice.",
+  "markers": [
+   "seccion III, apartado ORGANIZACIÓN Y FUNCIONAMIENTO",
+   "title '<Municipio>. Organización y funcionamiento. Ordenanza' (no rango, no ELI)",
+   "'Aprobado inicialmente' + 'plazo de treinta días'"
+  ]
+ },
+ {
+  "id": "BOCM-20241213-62",
+  "url": "https://www.bocm.es/bocm-20241213-62",
+  "type": "municipal_ordinance_initial_approval_notice",
+  "title": "Campo Real - ordenanza vehículos de movilidad personal",
+  "excerpt_es": "El Pleno municipal, en sesión ordinaria de 30 de noviembre de 2024, acordó la aprobación inicial de la ordenanza municipal reguladora de la utilización de los vehículos de movilidad personal por las vías urbanas del municipio de Campo Real.\n[...] se somete a información pública por plazo de treinta días [...]\nSi transcurrido dicho plazo no se hubiesen presentado reclamaciones, se considerará aprobado definitivamente dicho acuerdo.",
+  "what_it_means_en": "Same pattern as Loeches: notice only, no ordinance text, and the title is identical to a final-approval item, so title alone cannot distinguish initial from final.",
+  "markers": [
+   "identical generic title to final approvals",
+   "'aprobación inicial' in body",
+   "'información pública'"
+  ]
+ },
+ {
+  "id": "BOCM-20241219-48",
+  "url": "https://www.bocm.es/bocm-20241219-48",
+  "type": "municipal_ordinance_final_approval_with_full_text",
+  "title": "Ambite - Ordenanza de protección del arbolado urbano",
+  "excerpt_es": "Al no haberse presentado reclamaciones durante el plazo de exposición al público, queda automáticamente elevado a definitivo el Acuerdo plenario inicial aprobatorio de la Ordenanza Reguladora de Protección del Arbolado Urbano en el municipio de Ambite, siendo la fecha de entrada en vigor el 20 de noviembre de 2024, cuyo texto íntegro se hace público, para su general conocimiento y en cumplimiento de lo previsto en el artículo 70.2 de la Ley 7/1985 [...]\nORDENANZA REGULADORA DE PROTECCIÓN DEL ARBOLADO URBANO EN EL MUNICIPIO DE AMBITE\nEXPOSICIÓN DE MOTIVOS",
+  "what_it_means_en": "Step 2: final approval and the full text (about 22,000 characters in XML) follows. Note the stated entry-into-force date (20 Nov 2024) is EARLIER than the publication date (19 Dec 2024): the BOCM publication of a municipal ordinance is not what makes it effective in this case.",
+  "markers": [
+   "same generic title",
+   "'queda automáticamente elevado a definitivo'",
+   "'cuyo texto íntegro se hace público'",
+   "stated 'fecha de entrada en vigor' precedes publication date"
+  ]
+ },
+ {
+  "id": "BOCM-20241128-60",
+  "url": "https://www.bocm.es/bocm-20241128-60",
+  "type": "municipal_ordinance_final_approval_text_blank_in_xml",
+  "title": "Navalcarnero - ordenanza zanjas y calas",
+  "excerpt_es": "[...] ha quedado automáticamente elevado a definitivo el acuerdo adoptado por el Ayuntamiento Pleno en sesión celebrada el día 30 de julio de 2024, de la ordenanza reguladora de zanjas y calas en la vía pública del procedimiento de las prestaciones económicas de emergencia social, cuyo contenido es el siguiente:\n[about 40 empty lines]\nNavalcarnero, a 18 de noviembre de 2024..El alcalde-presidente, José Luis Adell Fernández.",
+  "what_it_means_en": "Edge case: the notice says 'cuyo contenido es el siguiente' but the XML text holds only blank lines (content probably in an image/attachment; UNVERIFIED which). Also the sentence mixes two different ordinances (zanjas y calas / prestaciones de emergencia social), an apparent drafting slip.",
+  "markers": [
+   "announces text but XML body is empty",
+   "must fall back to PDF"
+  ]
+ },
+ {
+  "id": "BOCM-20241204-81",
+  "url": "https://www.bocm.es/bocm-20241204-81",
+  "type": "municipal_item_mislabelled_as_ordinance",
+  "title": "Griñón - 'Ordenanza' label but really a planning amendment",
+  "excerpt_es": "Por acuerdo del Pleno del Ayuntamiento de Griñón en sesión ordinaria celebrada el día 18 de noviembre de 2024, se aprueba inicialmente la Modificación Puntual de las NNSS de Planeamiento de Griñón, Regulación de la Ordenanza de los Conjuntos Residenciales. [...] sometido a información pública durante el plazo de un mes",
+  "what_it_means_en": "The section tag 'Organización y funcionamiento. Ordenanza' is applied to a town-planning change (NNSS = Normas Subsidiarias, an urban plan) where 'Ordenanza' is a zoning rule inside the plan. Filtering by the word 'Ordenanza' over-includes.",
+  "markers": [
+   "title says Ordenanza",
+   "body is planning (NNSS)",
+   "initial approval, 1 month public exposure"
+  ]
+ },
+ {
+  "id": "BOCM-20260805-1",
+  "url": "https://www.bocm.es/bocm-20260805-1",
+  "type": "order_new",
+  "title": "Orden de 28 de julio de 2026, Consejería de Economía, Hacienda y Empleo (presupuestos)",
+  "excerpt_es": "ORDEN de 28 de julio de 2026, de la Consejería de Economía, Hacienda y Empleo, sobre los procedimientos de las modificaciones de los presupuestos del sector público autonómico y de los gastos de carácter plurianual.\n[...]\nArtículo 1\nObjeto\nLa presente orden tiene como objeto:\na)\tRegular los procedimientos para la tramitación de las modificaciones de los presupuestos [...]\n[...]\nDISPOSICIÓN FINAL SEGUNDA\nEntrada en vigor\nLa presente orden entrará en vigor el día siguiente al de su publicación [...]",
+  "what_it_means_en": "An 'Orden' is issued by one minister/Consejería (not the whole Government as a Decreto, not the parliament as a Ley). It ranks below a decree. Its internal structure (articles, finals) looks like a law's.",
+  "markers": [
+   "title 'ORDEN de D de mes de AAAA, de la Consejería de ...'",
+   "rango ORDEN, seccion I.A (when regulatory)",
+   "no 'Hago saber' formula; signed by the Consejero"
+  ]
+ },
+ {
+  "id": "BOCM-20141024-2",
+  "url": "https://www.bocm.es/bocm-20141024-2",
+  "type": "order_amending_order",
+  "title": "Orden de 16 de octubre de 2014 (modifica la Orden 1/2008, Plan Alquila)",
+  "excerpt_es": "ORDEN de 16 de octubre de 2014, por la que se modifica la Orden 1/2008, de 15 de enero, por la que se establecen las medidas de fomento al alquiler en la Comunidad de Madrid.\n[...]\nArtículo único\nModificación de la Orden 1/2008 [...]\nUno.  El preámbulo de la Orden queda redactado en su párrafo cuarto, de la siguiente manera:\n[...]\nDos.  Se da nueva redacción al artículo 2:",
+  "what_it_means_en": "Orders amend orders with the same Uno/Dos technique. Note a new variant of 'replace': 'Se da nueva redacción al artículo 2'. The preamble of the target can itself be amended.",
+  "markers": [
+   "'por la que se modifica la Orden N/AAAA'",
+   "variant verbs 'se da nueva redacción'",
+   "amends a preamble, not only articles"
+  ]
+ },
+ {
+  "id": "BOCM-20221222-1",
+  "url": "https://www.bocm.es/bocm-20221222-1",
+  "type": "omnibus_law_amends_many_norms",
+  "title": "Ley 11/2022 de Medidas Urgentes (omnibus; ~525,000 characters in XML)",
+  "excerpt_es": "Artículo uno.  Modificación de la Ley 9/1990, de 8 de noviembre, Reguladora de la Hacienda de la Comunidad de Madrid.\n[...]\nArtículo dos.  Modificación del Texto Refundido de las Disposiciones Legales de la Comunidad de Madrid en materia de tributos cedidos por el Estado aprobado por Decreto Legislativo 1/2010, de 21 de octubre.\n[...]\nArtículo tres.  Modificación del Texto Refundido de la Ley de Tasas y Precios Públicos [...]\nArtículo cuatro.  Modificación de la Ley 9/1995, de 28 de marzo, de Medidas de Política Territorial, Suelo y Urbanismo.",
+  "what_it_means_en": "One law whose articles are each an amendment of a different existing law (finance, taxes, fees, planning ... ). Title does not name the targets ('Medidas Urgentes ...'), so the list of targets lives only in the article headings. Counts of verbs in its text: 'queda(n) redactad*' about 172, 'se añade/incorpora' about 51, suprim* about 18.",
+  "markers": [
+   "title with 'Medidas' / 'Medidas Fiscales' and no 'se modifica'",
+   "articles titled 'Modificación de la Ley X'",
+   "dozens of 'Uno., Dos., ...' items per article",
+   "DF 'Entrada en vigor' may have several paragraphs"
+  ]
+ },
+ {
+  "id": "BOCM-20241226-1",
+  "url": "https://www.bocm.es/bocm-20241226-1",
+  "type": "omnibus_law_terminology",
+  "title": "Ley 6/2024 (adaptación terminológica discapacidad)",
+  "excerpt_es": "Artículo primero\nModificación de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid\nLa Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, queda modificada como sigue:\nUno.  El apartado 2 del artículo 30 queda redactado de la siguiente manera: [...]\nDos.  En el apartado 2 del artículo 71 el término “disminuido psíquico o físico” se entiende referido a “persona con discapacidad”.\nArtículo segundo\nModificación de la Ley 11/1998, [...]",
+  "what_it_means_en": "A short omnibus that edits several laws to replace outdated wording. Item 'Dos' is a third kind of amendment: a term substitution ('se entiende referido a') rather than full re-drafting.",
+  "markers": [
+   "title 'Adaptación Normativa ... terminología'",
+   "one article per target law",
+   "term-substitution verb 'se entiende referido a'"
+  ]
+ },
+ {
+  "id": "BOCM-20141017-1",
+  "url": "https://www.bocm.es/bocm-20141017-1",
+  "type": "amendment_of_an_amendment",
+  "title": "Decreto 120/2014 modifica el Decreto 116/2014 (que a su vez modifica la estructura de la Consejería)",
+  "excerpt_es": "DECRETO 120/2014, de 16 de octubre, del Consejo de Gobierno, por el que se modifica el Decreto 116/2014, de 9 de octubre, del Consejo de Gobierno, por el que se modifica la estructura orgánica de la Consejería de Economía y Hacienda.\n[...]\nSe modifican los apartados 3 y 4 del artículo único del Decreto 116/2014 [...]\nUno.  El apartado 3 del artículo único queda redactado en los siguientes términos: [...]",
+  "what_it_means_en": "A decree published 7 days after another decree rewrites parts of it. The target (116/2014) is itself an amendment of a structure decree, so the chain is: base structure -> 116/2014 -> 120/2014. A consolidation must fold 120/2014 into 116/2014's text first, then into the base. Also contains a generic repeal clause (DF primera) and immediate vigor.",
+  "markers": [
+   "title nests two 'por el que se modifica'",
+   "'Se modifican los apartados 3 y 4 del artículo único del Decreto N'",
+   "target is an 'artículo único' of an amending decree"
+  ]
+ },
+ {
+  "id": "BOCM-20220721-2",
+  "url": "https://www.bocm.es/bocm-20220721-2",
+  "type": "amendment_chain_decree_structure",
+  "title": "Decreto 66/2022 (modifica Decreto 88/2021, ya modificado por 157/2021 y 212/2021) - from earlier notes and the stored sample",
+  "excerpt_es": "DECRETO 66/2022, de 20 de julio, del Consejo de Gobierno, por el que se modifica el Decreto 88/2021, de 30 de junio, del Consejo de Gobierno, por el que se modifica la estructura orgánica básica de las Consejerías de la Comunidad de Madrid.\n[...]\nMediante el Decreto 88/2021 [...] Una vez aprobado el citado decreto se planteó la conveniencia de su modificación [...] mediante el Decreto 157/2021 [...] mediante el Decreto 212/2021 [...]",
+  "what_it_means_en": "Repeated reorganisations: the same base decree is amended several times, and the preamble lists the earlier amendments. Useful for teaching 'history of a norm' (each change layered on the previous version).",
+  "markers": [
+   "title nests 'se modifica ... por el que se modifica'",
+   "preamble enumerates earlier modifications"
+  ]
+ }
+]

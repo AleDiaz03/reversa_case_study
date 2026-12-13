@@ -1,0 +1,83 @@
+{
+    "status": {
+        "code": "200",
+        "text": "ok"
+    },
+    "data": [
+        {
+            "materias": [
+                {
+                    "materia": {
+                        "codigo": "5231",
+                        "texto": "Servicios Sociales de las Comunidades Aut\u00f3nomas"
+                    }
+                }
+            ],
+            "notas": {
+                "nota": "Publicada en el BOCM n\u00fam. 304, de 22 de diciembre de 2022."
+            },
+            "referencias": {
+                "anteriores": [
+                    {
+                        "anterior": [
+                            {
+                                "id_norma": "BOE-A-2003-13185",
+                                "relacion": {
+                                    "codigo": "210",
+                                    "texto": "DEROGA"
+                                },
+                                "texto": "Ley 11\/2003, de 27 de marzo"
+                            },
+                            {
+                                "id_norma": "BOE-A-2003-4505",
+                                "relacion": {
+                                    "codigo": "210",
+                                    "texto": "DEROGA"
+                                },
+                                "texto": "Ley 11\/2002, de 18 de diciembre"
+                            },
+                            {
+                                "id_norma": "",
+                                "relacion": {
+                                    "codigo": "210",
+                                    "texto": "DEROGA"
+                                },
+                                "texto": "la Orden 1311\/2017, de 3 de agosto (BOCM n\u00fam. 196, de 18 de agosto de 2017)"
+                            },
+                            {
+                                "id_norma": "BOE-A-1983-6317",
+                                "relacion": {
+                                    "codigo": "440",
+                                    "texto": "DE CONFORMIDAD con"
+                                },
+                                "texto": "el Estatuto aprobado por Ley Org\u00e1nica 3\/1983, de 25 de febrero"
+                            }
+                        ]
+                    }
+                ],
+                "posteriores": [
+                    {
+                        "posterior": [
+                            {
+                                "id_norma": "BOCM-m-2023-90007",
+                                "relacion": {
+                                    "codigo": "201",
+                                    "texto": "CORRECCI\u00d3N de errores"
+                                },
+                                "texto": "en BOCM n\u00fam. 9 de 11 de enero de 2023"
+                            },
+                            {
+                                "id_norma": "BOCM-m-2023-90009",
+                                "relacion": {
+                                    "codigo": "203",
+                                    "texto": "SE CORRIGEN errores"
+                                },
+                                "texto": "de la Correcci\u00f3n de errores de la Ley 12\/2022, de 21 de diciembre, en BOCM n\u00fam. 10 de 12 de enero de 2023"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "law-9-2017",
+ "name": "Ley 9/2017",
+ "title": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de vivienda protegida",
+ "modified_by": [
+  {
+   "pub": "BOCM-20241227-1",
+   "ops": [
+    "repeal",
+    "replace"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "law-9-2017:u002",
+   "name": "Artículo 1",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Artículo 1.  Objeto\nEs objeto de la presente Ley:\na)  Establecer el mecanismo de naturaleza no tributaria que compense la repercusión obligatoria de la cuota líquida del Impuesto de Bienes Inmuebles, así como de la parte proporcional de la cuota líquida del Impuesto sobre el Valor Añadido en los casos en que el Impuesto de Bienes Inmuebles forme parte de la base imponible del mismo, que corresponda a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid, de forma que no constituya para los mismos un incremento de las cantidades a abonar.\nb)  La supresión de la tipología de vivienda protegida para arrendamiento con opción a compra.\nc)  La regulación del desarrollo de políticas de vivienda con protección pública a través de la Agencia de Vivienda Social.\nd)  El establecimiento de garantías legales para los arrendatarios de vivienda protegida.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Artículo 1",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      },
+      {
+       "pub": "BOCM-20241227-1",
+       "op": "repeal",
+       "unit": "b",
+       "instruction": "Se deroga el artículo 1 b de la ley 9/2017, en el que se suprimía la tipología de vivienda protegida para arrendamiento con opción de compra."
+      }
+     ],
+     "warnings": []
+    },
+    {
+     "from_": "2024-12-28",
+     "text": "Artículo 1.  Objeto\nEs objeto de la presente Ley:\na)  Establecer el mecanismo de naturaleza no tributaria que compense la repercusión obligatoria de la cuota líquida del Impuesto de Bienes Inmuebles, así como de la parte proporcional de la cuota líquida del Impuesto sobre el Valor Añadido en los casos en que el Impuesto de Bienes Inmuebles forme parte de la base imponible del mismo, que corresponda a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid, de forma que no constituya para los mismos un incremento de las cantidades a abonar.\nc)  La regulación del desarrollo de políticas de vivienda con protección pública a través de la Agencia de Vivienda Social.\nd)  El establecimiento de garantías legales para los arrendatarios de vivienda protegida.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Artículo 1",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u008",
+   "name": "Artículo 2",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Artículo 2.  Reducción por importe equivalente a la cuantía de la repercusión  obligatoria del Impuesto de Bienes Inmuebles\nEn el supuesto de arrendamiento de bienes inmuebles destinados a vivienda y anejos, la Agencia de Vivienda Social de la Comunidad de Madrid efectuará una reducción por importe equivalente al cien por 100 de la cuantía repercutida en concepto de cuota líquida del Impuesto de Bienes Inmuebles, así como de la parte proporcional de la cuota del Impuesto sobre el Valor Añadido en los casos en que el Impuesto de Bienes Inmuebles forme parte de la base imponible del mismo, que corresponda abonar a los arrendatarios de sus viviendas y anejos, extendiéndose a las cuantías no prescritas conforme al artículo 1966 del Código Civil.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Artículo 2",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u010",
+   "name": "Artículo 3",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Artículo 3.  Tipología de vivienda con protección pública\nEl acceso a la vivienda con protección pública será en propiedad o en arrendamiento.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Artículo 3",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    },
+    {
+     "from_": "2024-12-28",
+     "text": "Artículo 3.  Tipología de vivienda con protección pública\nEl acceso a la vivienda con protección pública será en propiedad, en arrendamiento y/o a través de otras formas de acceso que puedan estar previstas por la legislación",
+     "sources": [
+      {
+       "pub": "BOCM-20241227-1",
+       "op": "replace",
+       "unit": "Artículo 3",
+       "instruction": "Se modifica el artículo 3 de la misma ley, quedando redactado como sigue:"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u011",
+   "name": "Artículo 4",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Artículo 4.  Políticas de vivienda con protección pública a través de la Agencia de Vivienda Social\nEl desarrollo de políticas de vivienda con protección pública a través de la Agencia de Vivienda Social se efectuará, principalmente, con la construcción y promoción de viviendas con la utilización de los suelos disponibles por parte de la Comunidad de Madrid, sin perjuicio de la adquisición de viviendas o bloques completos de viviendas en el mercado privado para su destino a vivienda protegida, a efectos del desarrollo y ejecución de políticas de integración o realojo.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Artículo 4",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u013",
+   "name": "Artículo 5",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Artículo 5.  Enajenación de promociones y garantías al inquilino\n1.  Las viviendas con protección pública para arrendamiento y arrendamiento con opción de compra calificadas definitivamente podrán ser enajenadas por sus promotores por promociones completas.\n2.  Cuando se trate de promociones mixtas, podrán ser enajenadas la totalidad de las Viviendas con Protección Pública para arrendamiento o arrendamiento con derecho de opción de compra que integran la promoción.\n3.  La enajenación prevista en el apartado anterior podrá efectuarse con libertad en el establecimiento del precio, en cualquier momento del período de vinculación a dicho régimen de uso, previa autorización de la Consejería competente en materia de vivienda, a un nuevo titular o titulares, con derecho de adquisición preferente para personas jurídicas de reconocida dedicación a la gestión de vivienda protegida con fines sociales, pudiendo retener, si así lo acuerdan, la gestión de las promociones, con la obligación por parte del nuevo o los nuevos titulares, de atenerse a las condiciones, plazos y rentas máximas establecidos, subrogándose en sus derechos y obligaciones.\n4.  En las enajenaciones reguladas en este precepto, el adquirente o nuevo titular quedará obligado a atenerse a las condiciones, plazos y rentas máximas establecidas en el contrato, subrogándose en todos los derechos y obligaciones. En cualquier caso, dichas enajenaciones no podrán ir en perjuicio de terceros.\n5.  Se exceptúa de lo dispuesto en los apartados anteriores la vivienda con protección pública cuya titularidad corresponda a la Comunidad de Madrid, que no podrá ser objeto de transmisión a terceros distintos de los inquilinos o sus causahabientes.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Artículo 5",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u019",
+   "name": "Disposición adicional",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Disposición adicional.  Convenios de colaboración\nLa Agencia de Vivienda Social podrá establecer con entidades privadas y con entidades financieras convenios de colaboración para la gestión de vivienda protegida en régimen de alquiler.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Disposición adicional",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u020",
+   "name": "Disposición transitoria",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Disposición transitoria.  A los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley no les será de aplicación la misma, rigiéndose por la normativa anterior.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Disposición transitoria",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u021",
+   "name": "Disposición final primera",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Disposición final primera.  Habilitación para desarrollo reglamentario\nEl Consejo de Gobierno, en el ámbito de sus competencias, podrá dictar cuantas disposiciones sean necesarias para la ejecución y desarrollo de lo establecido en esta Ley.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Disposición final primera",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u022",
+   "name": "Disposición final segunda",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Disposición final segunda.  Instrucciones de aplicación\nLa Agencia de Vivienda Social de la Comunidad de Madrid procederá a adoptar cuantas medidas ejecutivas y de gestión sean precisas para llevar a cabo la aplicación de lo dispuesto en esta Ley.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Disposición final segunda",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  },
+  {
+   "id": "law-9-2017:u023",
+   "name": "Disposición final tercera",
+   "status": "verified",
+   "points": [
+    {
+     "from_": "2017-07-21",
+     "text": "Disposición final tercera.  Entrada en vigor\nLa presente Ley entrará en vigor el día siguiente al de su publicación en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID.",
+     "sources": [
+      {
+       "pub": "BOCM-20170720-1",
+       "op": "create",
+       "unit": "Disposición final tercera",
+       "instruction": "Ley 9/2017, de 3 de julio, por la que se establece el mecanismo de naturaleza no tributaria compensatorio de la repercusión obligatoria del Impuesto sobre Bienes Inmuebles a los arrendatarios de viviendas de la Agencia de Vivienda Social de la Comunidad de Madrid y se adoptan medidas en materia de v"
+      }
+     ],
+     "warnings": []
+    }
+   ]
+  }
+ ],
+ "publications": {
+  "BOCM-20241227-1": {
+   "title": "Ley 7/2024, de 26 de diciembre, de Medidas para un desarrollo equilibrado en materia de medio ambiente y ordenación del territorio",
+   "date": "2024-12-27",
+   "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/12/27/BOCM-20241227-1.xml"
+  }
+ }
+}

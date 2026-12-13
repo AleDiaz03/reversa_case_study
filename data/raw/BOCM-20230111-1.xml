@@ -1,0 +1,156 @@
+<documento>
+  <metadatos>
+    <identificador>BOCM-20230111-1</identificador>
+    <origen_legislativo>Comunidad de Madrid</origen_legislativo>
+    <departamento>PRESIDENCIA DE LA COMUNIDAD</departamento>
+    <rango>CORRECCIÓN</rango>
+    <fecha_publicacion>2023/01/11</fecha_publicacion>
+    <fecha_disposicion>2022/12/21</fecha_disposicion>
+    <titulo>Ley
+– Corrección de errores de la Ley 12/2022, de 21 de diciembre, de Servicios Sociales de la Comunidad de Madrid</titulo>
+    <diario codigo="BOCM">Boletín Oficial de la Comunidad de Madrid</diario>
+    <pagina_inicial>1</pagina_inicial>
+    <pagina_final>1</pagina_final>
+    <diario_numero>9</diario_numero>
+    <seccion>I.  COMUNIDAD DE MADRID</seccion>
+    <url_html>https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof/spa/html</url_html>
+    <url_xml>https://www.bocm.es/boletin/CM_Orden_BOCM/2023/01/11/BOCM-20230111-1.xml</url_xml>
+    <url_json_ld>https://www.bocm.es/boletin/CM_Orden_BOCM/2023/01/11/BOCM-20230111-1.json</url_json_ld>
+    <url_pdf>https://www.bocm.es/boletin/CM_Orden_BOCM/2023/01/11/BOCM-20230111-1.PDF</url_pdf>
+    <url_epub>https://www.bocm.es/boletin/CM_Orden_BOCM/2023/01/11/BOCM-20230111-1.epub</url_epub>
+    <corrige>https://www.bocm.es/bocm-20221222-2</corrige>
+  </metadatos>
+  <metadatos_eli>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:eli="http://data.europa.eu/eli/ontology#">
+      <eli:LegalResource rdf:about="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111">
+        <eli:jurisdiction rdf:resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es-md"/>
+        <eli:type_document rdf:resource="http://www.elidata.es/mdr/authority/resource-type/1/l"/>
+        <eli:id_local rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BOCM-20230111-1</eli:id_local>
+        <eli:date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">-00-00</eli:date_document>
+        <eli:number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</eli:number>
+        <eli:subtype_document rdf:resource="http://www.elidata.es/mdr/authority/resource-type/1/corrigendum"/>
+        <eli:has_member>
+          <eli:LegalResource rdf:about="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof">
+            <eli:jurisdiction rdf:resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es-md"/>
+            <eli:type_document rdf:resource="http://www.elidata.es/mdr/authority/resource-type/1/l"/>
+            <eli:id_local rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BOCM-20230111-1</eli:id_local>
+            <eli:date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">-00-00</eli:date_document>
+            <eli:number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12</eli:number>
+            <eli:subtype_document rdf:resource="http://www.elidata.es/mdr/authority/resource-type/1/corrigendum"/>
+            <eli:version rdf:resource="http://www.elidata.es/mdr/authority/version/dof"/>
+            <eli:is_member_of rdf:resource="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111"/>
+            <eli:is_realized_by>
+              <eli:LegalExpression rdf:about="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof/spa">
+                <eli:language rdf:resource="http://www.elidata.es/mdr/authority/language/spa"/>
+                <eli:title>Corrección de errores de la Ley 12/2022, de 21 de diciembre, de Servicios Sociales de la Comunidad de Madrid</eli:title>
+                <eli:publisher rdf:resource="www.bocm.es"/>
+                <eli:date_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-01-11</eli:date_publication>
+                <eli:realizes rdf:resource="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof"/>
+                <eli:is_embodied_by>
+                  <eli:Format rdf:about="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof/spa/epub">
+                    <eli:format rdf:resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+                    <eli:embodies rdf:resource="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof/spa"/>
+                  </eli:Format>
+                </eli:is_embodied_by>
+                <eli:is_embodied_by>
+                  <eli:Format rdf:about="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof/spa/html">
+                    <eli:format rdf:resource="http://www.iana.org/assignments/media-types/text/html"/>
+                    <eli:embodies rdf:resource="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof/spa"/>
+                  </eli:Format>
+                </eli:is_embodied_by>
+                <eli:is_embodied_by>
+                  <eli:Format rdf:about="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof/spa/pdf">
+                    <eli:format rdf:resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+                    <eli:embodies rdf:resource="https://www.bocm.es/eli/es-md/l/2022/12/21/12/corrigendum/20230111/dof/spa"/>
+                  </eli:Format>
+                </eli:is_embodied_by>
+              </eli:LegalExpression>
+            </eli:is_realized_by>
+            <eli:corrects rdf:resource="https://www.bocm.es/eli/es-md/l/2022/12/21/12/dof"/>
+          </eli:LegalResource>
+        </eli:has_member>
+      </eli:LegalResource>
+    </rdf:RDF>
+  </metadatos_eli>
+  <analisis>
+    <seccion>I. COMUNIDAD DE MADRID</seccion>
+    <apartado>A) Disposiciones Generales</apartado>
+    <organismo>PRESIDENCIA DE LA COMUNIDAD</organismo>
+    <tipo_disposicion>CORRECCIÓN</tipo_disposicion>
+  </analisis>
+  <texto>I. COMUNIDAD DE MADRID
+A) Disposiciones Generales
+PRESIDENCIA DE LA COMUNIDAD
+1CORRECCIÓN de errores de la Ley 12/2022, de 21 de diciembre, de Servicios Sociales de la Comunidad de Madrid.
+Advertido error en el texto notificado por la Asamblea de Madrid y, por tanto, en la publicación de la Ley 12/2022, de 21 de diciembre, de Servicios Sociales de la Comunidad de Madrid, en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID número 304, de 22 de diciembre de 2022, se procede a su corrección en el siguiente sentido:
+Artículo 2
+En la numeración de los apartados:
+Donde dice:	 Debe decir:
+4 	 2
+2 	 3
+Artículo 5.1
+El segundo párrafo de la letra b) debe ir precedido de la letra c). Y a partir de ese lugar, en la identificación de los siguientes apartados
+Donde dice:	 Debe decir:
+c) 	 d)
+d) 	 e)
+e) 	 f)
+f) 	 g)
+g)	 h)
+h) 	 i)
+i) 	 j)
+j) 	 k)
+k) 	 l)
+l) 	 m)
+Artículo 10
+En el último apartado del artículo
+Donde dice:	 Debe decir:
+4 	 10
+Artículo 11
+En el penúltimo apartado del artículo
+Donde dice:	 Debe decir:
+10 	 4
+En el último apartado del artículo
+Donde dice:	 Debe decir:
+11 	 5
+Artículo 15
+En la numeración de los apartados, después del número 4
+Donde dice:	 Debe decir:
+4 	 5
+5 	 6
+6 	 7
+7 	 8
+8 	 9
+5 	 10
+6 	 11
+Artículo 69
+En la numeración de los apartados
+Donde dice:	 Debe decir:
+3 	 2
+Artículo 70
+En la numeración de los apartados, después del número 2
+Donde dice:	 Debe decir:
+2 	 3
+Artículo 84
+En el apartado 3, en la identificación de los apartados
+Donde dice:	 Debe decir:
+h) 	 g)
+i) 	 h)
+En la numeración de los apartados, después del número 7
+Donde dice:	 Debe decir:
+7 	 8
+8 	 9
+9 	 10
+Artículo 89
+En la identificación de los apartados, después de la letra d)
+Donde dice:	 Debe decir:
+d) 	 e)
+e) 	 f)
+f) 	 g)
+e) 	 h)
+f) 	 i)
+Artículo 105
+En la identificación de los apartados
+Donde dice:	 Debe decir:
+4 	 2
+(03/285/23)</texto>
+</documento>
