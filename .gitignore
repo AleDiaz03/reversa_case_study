@@ -9,3 +9,4 @@ data/*.db
 .DS_Store
 reversa_case_brief.pdf
 docs/
+Knowledge/
